@@ -1,0 +1,257 @@
+.compare-page {
+  padding: 40px 0;
+  min-height: 60vh;
+}
+
+.compare-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0 0 24px;
+  color: #0f172a;
+}
+
+.compare-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  font-size: 14px;
+  color: #64748b;
+}
+
+.compare-clear-btn {
+  padding: 6px 16px;
+  background: #fee2e2;
+  color: #dc2626;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.compare-clear-btn:hover {
+  background: #fecaca;
+}
+
+.compare-empty {
+  text-align: center;
+  padding: 80px 20px;
+  color: #64748b;
+}
+
+.compare-empty svg {
+  color: #cbd5e1;
+  margin-bottom: 16px;
+}
+
+.compare-empty h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #0f172a;
+  margin: 0 0 8px;
+}
+
+.compare-empty p {
+  margin: 0 0 24px;
+}
+
+.compare-browse-btn {
+  display: inline-block;
+  padding: 10px 24px;
+  background: #6366f1;
+  color: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.compare-browse-btn:hover {
+  background: #4f46e5;
+}
+
+.compare-table-wrap {
+  overflow-x: auto;
+  margin-bottom: 48px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+}
+
+.compare-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  min-width: 700px;
+}
+
+.compare-table th,
+.compare-table td {
+  padding: 16px 12px;
+  text-align: center;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 14px;
+  vertical-align: middle;
+}
+
+.compare-table th {
+  background: #f8fafc;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.compare-product-header {
+  position: relative;
+  min-width: 200px;
+}
+
+.compare-remove {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 24px;
+  height: 24px;
+  background: #fee2e2;
+  color: #dc2626;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 16px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.compare-remove:hover {
+  background: #fecaca;
+}
+
+.compare-product-name {
+  font-weight: 600;
+  font-size: 14px;
+  color: #0f172a;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.compare-product-name:hover {
+  color: #6366f1;
+}
+
+.compare-empty-col {
+  background: #f8fafc;
+  color: #94a3b8;
+  font-weight: 400;
+  font-size: 13px;
+}
+
+.compare-label {
+  text-align: left !important;
+  font-weight: 500;
+  color: #64748b;
+  background: #f8fafc;
+  white-space: nowrap;
+}
+
+.compare-img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.compare-action-btn {
+  display: inline-block;
+  padding: 6px 16px;
+  background: #6366f1;
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.compare-action-btn:hover {
+  background: #4f46e5;
+}
+
+.compare-product-picker {
+  margin-top: 40px;
+}
+
+.compare-product-picker h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 0 16px;
+  color: #0f172a;
+}
+
+.compare-product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+}
+
+.compare-product-card {
+  position: relative;
+  padding: 12px;
+  border: 2px solid #e2e8f0;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.compare-product-card:hover {
+  border-color: #c7d2fe;
+  background: #f8faff;
+}
+
+.compare-product-card.selected {
+  border-color: #6366f1;
+  background: #eef2ff;
+}
+
+.compare-card-img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+.compare-card-info {
+  text-align: left;
+}
+
+.compare-card-name {
+  font-size: 13px;
+  font-weight: 500;
+  color: #0f172a;
+  margin-bottom: 4px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.compare-card-price {
+  font-size: 14px;
+  font-weight: 700;
+  color: #dc2626;
+}
+
+.compare-card-check {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 22px;
+  height: 22px;
+  background: #6366f1;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+}

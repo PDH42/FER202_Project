@@ -1,0 +1,89 @@
+/* Status Badge base */
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  background-color: var(--badge-bg-color, rgba(100,116,139,0.1));
+  font-weight: 500;
+  white-space: nowrap;
+  border: 1px solid transparent;
+  transition: all 0.15s ease;
+  cursor: default;
+}
+
+.status-badge:hover {
+  filter: brightness(0.97);
+}
+
+/* Dot indicator */
+.badge-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--badge-dot-color, #64748b);
+  flex-shrink: 0;
+  box-shadow: 0 0 0 2px var(--badge-bg-color, rgba(100,116,139,0.1));
+  animation: badgeDotPulse 2s infinite;
+}
+
+@keyframes badgeDotPulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+/* Label */
+.badge-label {
+  color: var(--badge-dot-color, #64748b);
+  font-size: 12px;
+  letter-spacing: 0.01em;
+}
+
+/* Size variants */
+.badge-sm {
+  padding: 2px 8px;
+  gap: 4px;
+}
+
+.badge-sm .badge-dot {
+  width: 5px;
+  height: 5px;
+}
+
+.badge-sm .badge-label {
+  font-size: 11px;
+}
+
+.badge-lg {
+  padding: 6px 14px;
+  gap: 8px;
+}
+
+.badge-lg .badge-dot {
+  width: 9px;
+  height: 9px;
+}
+
+.badge-lg .badge-label {
+  font-size: 14px;
+}
+
+/* Pulse animation only for "active" statuses */
+.status-badge[data-active="true"] .badge-dot {
+  animation: badgeDotPulse 2s infinite;
+}
+
+/* Different animation speeds per status type */
+.status-badge.status-order .badge-dot,
+.status-badge.status-ticket .badge-dot {
+  animation-duration: 2.5s;
+}
+
+.status-badge.status-product .badge-dot {
+  animation: none;
+}

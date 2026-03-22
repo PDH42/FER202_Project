@@ -1,0 +1,3391 @@
+{
+  "roles": [
+    {
+      "id": 1,
+      "code": "ADMIN",
+      "name": "Admin",
+      "description": "System administrator",
+      "status": "active",
+      "createdAt": "2026-03-01T08:00:00Z",
+      "updatedAt": "2026-03-01T08:00:00Z"
+    },
+    {
+      "id": 2,
+      "code": "STAFF",
+      "name": "Staff",
+      "description": "Operational staff",
+      "status": "active",
+      "createdAt": "2026-03-01T08:00:00Z",
+      "updatedAt": "2026-03-01T08:00:00Z"
+    },
+    {
+      "id": 3,
+      "code": "CUSTOMER",
+      "name": "Customer",
+      "description": "Registered customer",
+      "status": "active",
+      "createdAt": "2026-03-01T08:00:00Z",
+      "updatedAt": "2026-03-01T08:00:00Z"
+    }
+  ],
+  "permissions": [
+    {
+      "id": 1,
+      "code": "MANAGE_USERS",
+      "name": "Manage Users"
+    },
+    {
+      "id": 2,
+      "code": "MANAGE_PRODUCTS",
+      "name": "Manage Products"
+    },
+    {
+      "id": 3,
+      "code": "MANAGE_ORDERS",
+      "name": "Manage Orders"
+    },
+    {
+      "id": 4,
+      "code": "MANAGE_INVENTORY",
+      "name": "Manage Inventory"
+    },
+    {
+      "id": 5,
+      "code": "MANAGE_SUPPORT",
+      "name": "Manage Support"
+    },
+    {
+      "id": 6,
+      "code": "MANAGE_PROMOTIONS",
+      "name": "Manage Promotions"
+    },
+    {
+      "id": 7,
+      "code": "VIEW_ANALYTICS",
+      "name": "View Analytics"
+    },
+    {
+      "id": 8,
+      "code": "CONFIGURE_SYSTEM",
+      "name": "Configure System"
+    },
+    {
+      "id": 9,
+      "code": "VIEW_PRODUCTS",
+      "name": "Xem san pham",
+      "module": "products",
+      "description": "Xem danh sach san pham",
+      "status": "active",
+      "createdAt": "2026-03-01T08:00:00Z",
+      "updatedAt": "2026-03-01T08:00:00Z"
+    },
+    {
+      "id": 10,
+      "code": "MANAGE_CART",
+      "name": "Quan ly gio hang",
+      "module": "orders",
+      "description": "Them sua xoa san pham trong gio hang",
+      "status": "active",
+      "createdAt": "2026-03-01T08:00:00Z",
+      "updatedAt": "2026-03-01T08:00:00Z"
+    },
+    {
+      "id": 11,
+      "code": "PLACE_ORDER",
+      "name": "Dat hang",
+      "module": "orders",
+      "description": "Tao don hang moi",
+      "status": "active",
+      "createdAt": "2026-03-01T08:00:00Z",
+      "updatedAt": "2026-03-01T08:00:00Z"
+    },
+    {
+      "id": 12,
+      "code": "VIEW_OWN_ORDERS",
+      "name": "Xem don hang cua minh",
+      "module": "orders",
+      "description": "Xem lich su don hang",
+      "status": "active",
+      "createdAt": "2026-03-01T08:00:00Z",
+      "updatedAt": "2026-03-01T08:00:00Z"
+    },
+    {
+      "id": 13,
+      "code": "CANCEL_ORDER",
+      "name": "Huy don hang",
+      "module": "orders",
+      "description": "Huy don hang da dat",
+      "status": "active",
+      "createdAt": "2026-03-01T08:00:00Z",
+      "updatedAt": "2026-03-01T08:00:00Z"
+    },
+    {
+      "id": 14,
+      "code": "MANAGE_ADDRESSES",
+      "name": "Quan ly dia chi",
+      "module": "accounts",
+      "description": "Them sua xoa dia chi giao hang",
+      "status": "active",
+      "createdAt": "2026-03-01T08:00:00Z",
+      "updatedAt": "2026-03-01T08:00:00Z"
+    },
+    {
+      "id": 15,
+      "code": "SUBMIT_REVIEW",
+      "name": "Viet danh gia",
+      "module": "reviews",
+      "description": "Danh gia san pham da mua",
+      "status": "active",
+      "createdAt": "2026-03-01T08:00:00Z",
+      "updatedAt": "2026-03-01T08:00:00Z"
+    },
+    {
+      "id": 16,
+      "code": "SUBMIT_WARRANTY",
+      "name": "Gui yeu cau bao hanh",
+      "module": "support",
+      "description": "Gui yeu cau bao hanh san pham",
+      "status": "active",
+      "createdAt": "2026-03-01T08:00:00Z",
+      "updatedAt": "2026-03-01T08:00:00Z"
+    },
+    {
+      "id": 17,
+      "code": "REQUEST_RETURN",
+      "name": "Yeu cau doi tra",
+      "module": "support",
+      "description": "Yeu cau doi tra san pham",
+      "status": "active",
+      "createdAt": "2026-03-01T08:00:00Z",
+      "updatedAt": "2026-03-01T08:00:00Z"
+    },
+    {
+      "id": 18,
+      "code": "VIEW_WISHLIST",
+      "name": "Xem wishlist",
+      "module": "products",
+      "description": "Xem danh sach yeu thich",
+      "status": "active",
+      "createdAt": "2026-03-01T08:00:00Z",
+      "updatedAt": "2026-03-01T08:00:00Z"
+    },
+    {
+      "id": 19,
+      "code": "SUBMIT_SUPPORT",
+      "name": "Gui yeu cau ho tro",
+      "module": "support",
+      "description": "Gui yeu cau ho tro",
+      "status": "active",
+      "createdAt": "2026-03-01T08:00:00Z",
+      "updatedAt": "2026-03-01T08:00:00Z"
+    },
+    {
+      "id": 20,
+      "code": "REQUEST_CONSULTATION",
+      "name": "Yeu cau tu van",
+      "module": "consultations",
+      "description": "Yeu cau tu van san pham",
+      "status": "active",
+      "createdAt": "2026-03-01T08:00:00Z",
+      "updatedAt": "2026-03-01T08:00:00Z"
+    },
+    {
+      "id": 21,
+      "code": "VIEW_QUOTATIONS",
+      "name": "Xem bao gia",
+      "module": "quotations",
+      "description": "Xem bao gia da nhan",
+      "status": "active",
+      "createdAt": "2026-03-01T08:00:00Z",
+      "updatedAt": "2026-03-01T08:00:00Z"
+    }
+  ],
+  "rolePermissions": [
+    {
+      "id": 1,
+      "roleId": 1,
+      "permissionId": 1
+    },
+    {
+      "id": 2,
+      "roleId": 1,
+      "permissionId": 2
+    },
+    {
+      "id": 3,
+      "roleId": 1,
+      "permissionId": 3
+    },
+    {
+      "id": 4,
+      "roleId": 1,
+      "permissionId": 4
+    },
+    {
+      "id": 5,
+      "roleId": 1,
+      "permissionId": 5
+    },
+    {
+      "id": 6,
+      "roleId": 1,
+      "permissionId": 6
+    },
+    {
+      "id": 7,
+      "roleId": 1,
+      "permissionId": 7
+    },
+    {
+      "id": 8,
+      "roleId": 1,
+      "permissionId": 8
+    },
+    {
+      "id": 9,
+      "roleId": 2,
+      "permissionId": 2
+    },
+    {
+      "id": 10,
+      "roleId": 2,
+      "permissionId": 3
+    },
+    {
+      "id": 11,
+      "roleId": 2,
+      "permissionId": 4
+    },
+    {
+      "id": 12,
+      "roleId": 2,
+      "permissionId": 5
+    },
+    {
+      "id": 13,
+      "roleId": 2,
+      "permissionId": 6
+    }
+  ],
+  "statusDefinitions": [
+    {
+      "id": 1,
+      "module": "users",
+      "code": "active",
+      "label": "Active"
+    },
+    {
+      "id": 2,
+      "module": "users",
+      "code": "inactive",
+      "label": "Inactive"
+    },
+    {
+      "id": 3,
+      "module": "users",
+      "code": "suspended",
+      "label": "Suspended"
+    },
+    {
+      "id": 4,
+      "module": "users",
+      "code": "pending_verification",
+      "label": "Pending Verification"
+    },
+    {
+      "id": 5,
+      "module": "brands",
+      "code": "active",
+      "label": "Active"
+    },
+    {
+      "id": 6,
+      "module": "brands",
+      "code": "inactive",
+      "label": "Inactive"
+    },
+    {
+      "id": 7,
+      "module": "categories",
+      "code": "active",
+      "label": "Active"
+    },
+    {
+      "id": 8,
+      "module": "categories",
+      "code": "inactive",
+      "label": "Inactive"
+    },
+    {
+      "id": 9,
+      "module": "products",
+      "code": "draft",
+      "label": "Draft"
+    },
+    {
+      "id": 10,
+      "module": "products",
+      "code": "published",
+      "label": "Published"
+    },
+    {
+      "id": 11,
+      "module": "products",
+      "code": "hidden",
+      "label": "Hidden"
+    },
+    {
+      "id": 12,
+      "module": "products",
+      "code": "archived",
+      "label": "Archived"
+    },
+    {
+      "id": 13,
+      "module": "productVariants",
+      "code": "active",
+      "label": "Active"
+    },
+    {
+      "id": 14,
+      "module": "productVariants",
+      "code": "inactive",
+      "label": "Inactive"
+    },
+    {
+      "id": 15,
+      "module": "productVariants",
+      "code": "out_of_stock",
+      "label": "Out Of Stock"
+    },
+    {
+      "id": 16,
+      "module": "carts",
+      "code": "active",
+      "label": "Active"
+    },
+    {
+      "id": 17,
+      "module": "carts",
+      "code": "checked_out",
+      "label": "Checked Out"
+    },
+    {
+      "id": 18,
+      "module": "wishlists",
+      "code": "active",
+      "label": "Active"
+    },
+    {
+      "id": 19,
+      "module": "orders",
+      "code": "pending",
+      "label": "Pending"
+    },
+    {
+      "id": 20,
+      "module": "orders",
+      "code": "processing",
+      "label": "Processing"
+    },
+    {
+      "id": 21,
+      "module": "orders",
+      "code": "shipping",
+      "label": "Shipping"
+    },
+    {
+      "id": 22,
+      "module": "orders",
+      "code": "delivered",
+      "label": "Delivered"
+    },
+    {
+      "id": 23,
+      "module": "orders",
+      "code": "cancelled",
+      "label": "Cancelled"
+    },
+    {
+      "id": 24,
+      "module": "payments",
+      "code": "pending",
+      "label": "Pending"
+    },
+    {
+      "id": 25,
+      "module": "payments",
+      "code": "paid",
+      "label": "Paid"
+    },
+    {
+      "id": 26,
+      "module": "payments",
+      "code": "failed",
+      "label": "Failed"
+    },
+    {
+      "id": 27,
+      "module": "reviews",
+      "code": "visible",
+      "label": "Visible"
+    },
+    {
+      "id": 28,
+      "module": "reviews",
+      "code": "hidden",
+      "label": "Hidden"
+    },
+    {
+      "id": 29,
+      "module": "supportTickets",
+      "code": "open",
+      "label": "Open"
+    },
+    {
+      "id": 30,
+      "module": "supportTickets",
+      "code": "in_progress",
+      "label": "In Progress"
+    },
+    {
+      "id": 31,
+      "module": "supportTickets",
+      "code": "closed",
+      "label": "Closed"
+    },
+    {
+      "id": 32,
+      "module": "warrantyRequests",
+      "code": "pending_inspection",
+      "label": "Pending Inspection"
+    },
+    {
+      "id": 33,
+      "module": "warrantyRequests",
+      "code": "approved",
+      "label": "Approved"
+    },
+    {
+      "id": 34,
+      "module": "warrantyRequests",
+      "code": "rejected",
+      "label": "Rejected"
+    },
+    {
+      "id": 35,
+      "module": "coupons",
+      "code": "active",
+      "label": "Active"
+    },
+    {
+      "id": 36,
+      "module": "coupons",
+      "code": "expired",
+      "label": "Expired"
+    },
+    {
+      "id": 37,
+      "module": "banners",
+      "code": "active",
+      "label": "Active"
+    },
+    {
+      "id": 38,
+      "module": "banners",
+      "code": "inactive",
+      "label": "Inactive"
+    },
+    {
+      "id": 39,
+      "module": "notifications",
+      "code": "unread",
+      "label": "Unread"
+    },
+    {
+      "id": 40,
+      "module": "notifications",
+      "code": "read",
+      "label": "Read"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "fullName": "System Administrator",
+      "email": "admin@laptopshop.com",
+      "password": "admin123",
+      "phone": "0900000001",
+      "roleId": 1,
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=admin",
+      "status": "active",
+      "gender": "male",
+      "dateOfBirth": "1998-01-10",
+      "lastLoginAt": "2026-03-10T08:00:00Z",
+      "isEmailVerified": true,
+      "createdAt": "2026-03-01T08:00:00Z",
+      "updatedAt": "2026-03-10T08:00:00Z"
+    },
+    {
+      "id": 2,
+      "fullName": "Le Thi Staff",
+      "email": "staff@laptopshop.com",
+      "password": "staff123",
+      "phone": "0900000002",
+      "roleId": 2,
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=staff",
+      "status": "active",
+      "gender": "female",
+      "dateOfBirth": "1999-05-20",
+      "lastLoginAt": "2026-03-10T07:30:00Z",
+      "isEmailVerified": true,
+      "createdAt": "2026-03-01T08:30:00Z",
+      "updatedAt": "2026-03-10T07:30:00Z"
+    },
+    {
+      "id": 3,
+      "fullName": "Nguyen Van A",
+      "email": "customer1@laptopshop.com",
+      "password": "user123",
+      "phone": "0912345678",
+      "roleId": 3,
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=user1",
+      "status": "active",
+      "gender": "male",
+      "dateOfBirth": "2002-07-15",
+      "lastLoginAt": "2026-03-10T06:00:00Z",
+      "isEmailVerified": true,
+      "createdAt": "2026-03-02T09:00:00Z",
+      "updatedAt": "2026-03-10T06:00:00Z"
+    },
+    {
+      "id": 4,
+      "fullName": "Tran Thi B",
+      "email": "customer2@laptopshop.com",
+      "password": "user123",
+      "phone": "0987654321",
+      "roleId": 3,
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=user2",
+      "status": "active",
+      "gender": "female",
+      "dateOfBirth": "2001-03-21",
+      "lastLoginAt": "2026-03-09T17:20:00Z",
+      "isEmailVerified": false,
+      "createdAt": "2026-03-03T09:00:00Z",
+      "updatedAt": "2026-03-09T17:20:00Z"
+    }
+  ],
+  "brands": [
+    {
+      "id": 1,
+      "name": "Apple",
+      "slug": "apple",
+      "logo": "https://logo.clearbit.com/apple.com",
+      "status": "active",
+      "createdAt": "2026-03-01T09:00:00Z",
+      "updatedAt": "2026-03-01T09:00:00Z"
+    },
+    {
+      "id": 2,
+      "name": "Dell",
+      "slug": "dell",
+      "logo": "https://logo.clearbit.com/dell.com",
+      "status": "active",
+      "createdAt": "2026-03-01T09:00:00Z",
+      "updatedAt": "2026-03-01T09:00:00Z"
+    },
+    {
+      "id": 3,
+      "name": "ASUS",
+      "slug": "asus",
+      "logo": "https://logo.clearbit.com/asus.com",
+      "status": "active",
+      "createdAt": "2026-03-01T09:00:00Z",
+      "updatedAt": "2026-03-01T09:00:00Z"
+    },
+    {
+      "id": 4,
+      "name": "Lenovo",
+      "slug": "lenovo",
+      "logo": "https://logo.clearbit.com/lenovo.com",
+      "status": "active",
+      "createdAt": "2026-03-01T09:00:00Z",
+      "updatedAt": "2026-03-01T09:00:00Z"
+    },
+    {
+      "id": 5,
+      "name": "HP",
+      "slug": "hp",
+      "logo": "https://logo.clearbit.com/hp.com",
+      "status": "active",
+      "createdAt": "2026-03-01T09:00:00Z",
+      "updatedAt": "2026-03-01T09:00:00Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Gaming Laptop",
+      "slug": "gaming-laptop",
+      "description": "Gaming laptops with high performance",
+      "status": "active",
+      "createdAt": "2026-03-01T09:10:00Z",
+      "updatedAt": "2026-03-01T09:10:00Z"
+    },
+    {
+      "id": 2,
+      "name": "Ultrabook",
+      "slug": "ultrabook",
+      "description": "Thin and light laptops",
+      "status": "active",
+      "createdAt": "2026-03-01T09:10:00Z",
+      "updatedAt": "2026-03-01T09:10:00Z"
+    },
+    {
+      "id": 3,
+      "name": "Business Laptop",
+      "slug": "business-laptop",
+      "description": "Business and office laptops",
+      "status": "active",
+      "createdAt": "2026-03-01T09:10:00Z",
+      "updatedAt": "2026-03-01T09:10:00Z"
+    },
+    {
+      "id": 4,
+      "name": "MacBook",
+      "slug": "macbook",
+      "description": "Apple MacBook series",
+      "status": "active",
+      "createdAt": "2026-03-01T09:10:00Z",
+      "updatedAt": "2026-03-01T09:10:00Z"
+    },
+    {
+      "id": 5,
+      "name": "Creator Laptop",
+      "slug": "creator-laptop",
+      "description": "Laptops for designers and creators",
+      "status": "active",
+      "createdAt": "2026-03-01T09:10:00Z",
+      "updatedAt": "2026-03-01T09:10:00Z"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "MacBook Pro 16",
+      "slug": "macbook-pro-16",
+      "brandId": 1,
+      "categoryId": 4,
+      "shortDescription": "High-end laptop for creators and developers",
+      "description": "MacBook Pro 16 inch with premium display, powerful performance, long battery life and Apple ecosystem integration.",
+      "thumbnail": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "warrantyMonths": 12,
+      "operatingSystem": "macOS",
+      "status": "published",
+      "isFeatured": true,
+      "isVisible": true,
+      "averageRating": 4.9,
+      "reviewCount": 128,
+      "viewCount": 1220,
+      "soldCount": 86,
+      "createdBy": 2,
+      "updatedBy": 2,
+      "createdAt": "2026-03-01T10:00:00Z",
+      "updatedAt": "2026-03-10T08:00:00Z",
+      "price": 89990000,
+      "oldPrice": 99990000,
+      "stock": 7
+    },
+    {
+      "id": 2,
+      "name": "Dell XPS 15",
+      "slug": "dell-xps-15",
+      "brandId": 2,
+      "categoryId": 5,
+      "shortDescription": "Premium Windows ultrabook for work and design",
+      "description": "Dell XPS 15 features a stunning display, modern design, and excellent performance for professional users.",
+      "thumbnail": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "warrantyMonths": 12,
+      "operatingSystem": "Windows 11",
+      "status": "published",
+      "isFeatured": true,
+      "isVisible": true,
+      "averageRating": 4.7,
+      "reviewCount": 89,
+      "viewCount": 980,
+      "soldCount": 63,
+      "createdBy": 2,
+      "updatedBy": 2,
+      "createdAt": "2026-03-01T10:15:00Z",
+      "updatedAt": "2026-03-10T08:30:00Z",
+      "price": 54990000,
+      "oldPrice": 59990000,
+      "stock": 10
+    },
+    {
+      "id": 3,
+      "name": "ASUS ROG Strix G16",
+      "slug": "asus-rog-strix-g16",
+      "brandId": 3,
+      "categoryId": 1,
+      "shortDescription": "Powerful gaming laptop with RTX graphics",
+      "description": "ASUS ROG Strix G16 is designed for gamers with strong cooling, high refresh display and top-tier performance.",
+      "thumbnail": "https://images.unsplash.com/photo-1593642702821-c8da6771f0c6?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "warrantyMonths": 24,
+      "operatingSystem": "Windows 11",
+      "status": "published",
+      "isFeatured": true,
+      "isVisible": true,
+      "averageRating": 4.8,
+      "reviewCount": 167,
+      "viewCount": 1500,
+      "soldCount": 112,
+      "createdBy": 2,
+      "updatedBy": 2,
+      "createdAt": "2026-03-01T10:30:00Z",
+      "updatedAt": "2026-03-10T08:40:00Z",
+      "price": 52990000,
+      "oldPrice": 58990000,
+      "stock": 12
+    },
+    {
+      "id": 4,
+      "name": "Lenovo ThinkPad X1 Carbon",
+      "slug": "lenovo-thinkpad-x1-carbon",
+      "brandId": 4,
+      "categoryId": 3,
+      "shortDescription": "Business laptop with durability and security",
+      "description": "ThinkPad X1 Carbon is a premium business laptop with lightweight design, excellent keyboard and enterprise features.",
+      "thumbnail": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "warrantyMonths": 24,
+      "operatingSystem": "Windows 11 Pro",
+      "status": "published",
+      "isFeatured": false,
+      "isVisible": true,
+      "averageRating": 4.9,
+      "reviewCount": 234,
+      "viewCount": 870,
+      "soldCount": 74,
+      "createdBy": 2,
+      "updatedBy": 2,
+      "createdAt": "2026-03-01T10:45:00Z",
+      "updatedAt": "2026-03-10T08:50:00Z",
+      "price": 48990000,
+      "oldPrice": 52990000,
+      "stock": 8
+    },
+    {
+      "id": 5,
+      "name": "HP Spectre x360 14",
+      "slug": "hp-spectre-x360-14",
+      "brandId": 5,
+      "categoryId": 2,
+      "shortDescription": "Premium 2-in-1 laptop with OLED touch display",
+      "description": "HP Spectre x360 14 combines elegant design, touch screen flexibility and premium performance for modern users.",
+      "thumbnail": "https://images.unsplash.com/photo-1546776310-eef45dd6d63c?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "warrantyMonths": 12,
+      "operatingSystem": "Windows 11",
+      "status": "published",
+      "isFeatured": false,
+      "isVisible": true,
+      "averageRating": 4.6,
+      "reviewCount": 56,
+      "viewCount": 650,
+      "soldCount": 44,
+      "createdBy": 2,
+      "updatedBy": 2,
+      "createdAt": "2026-03-01T11:00:00Z",
+      "updatedAt": "2026-03-10T09:00:00Z",
+      "price": 42990000,
+      "oldPrice": 47990000,
+      "stock": 7
+    },
+    {
+      "id": 6,
+      "name": "MacBook Air 15",
+      "slug": "macbook-air-15",
+      "brandId": 1,
+      "categoryId": 4,
+      "shortDescription": "Thin and light Apple laptop for daily work",
+      "description": "MacBook Air 15 offers a large display, silent operation and long battery life, suitable for students and office users.",
+      "thumbnail": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "warrantyMonths": 12,
+      "operatingSystem": "macOS",
+      "status": "published",
+      "isFeatured": true,
+      "isVisible": true,
+      "averageRating": 4.8,
+      "reviewCount": 312,
+      "viewCount": 1410,
+      "soldCount": 205,
+      "createdBy": 2,
+      "updatedBy": 2,
+      "createdAt": "2026-03-01T11:15:00Z",
+      "updatedAt": "2026-03-10T09:10:00Z",
+      "price": 35990000,
+      "oldPrice": 39990000,
+      "stock": 16
+    },
+    {
+      "id": 7,
+      "name": "MacBook Pro 14",
+      "slug": "macbook-pro-14",
+      "brandId": 1,
+      "categoryId": 5,
+      "shortDescription": "Compact powerhouse for professionals on the go",
+      "description": "MacBook Pro 14 inch brings incredible performance with M3 chip, stunning Liquid Retina XDR display, and all-day battery life in a portable design.",
+      "thumbnail": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=1600&q=95",
+      "warrantyMonths": 12,
+      "operatingSystem": "macOS",
+      "status": "published",
+      "isFeatured": true,
+      "isVisible": true,
+      "averageRating": 4.8,
+      "reviewCount": 198,
+      "viewCount": 980,
+      "soldCount": 134,
+      "createdBy": 2,
+      "updatedBy": 2,
+      "createdAt": "2026-03-01T11:30:00Z",
+      "updatedAt": "2026-03-10T09:15:00Z",
+      "price": 49990000,
+      "oldPrice": 54990000,
+      "stock": 9
+    },
+    {
+      "id": 8,
+      "name": "Dell Alienware x16",
+      "slug": "dell-alienware-x16",
+      "brandId": 2,
+      "categoryId": 1,
+      "shortDescription": "Ultra-premium gaming laptop with RTX 4090",
+      "description": "Dell Alienware x16 delivers extreme gaming performance with Intel Core i9, NVIDIA RTX 4090, and a premium CNC aluminum chassis with customizable RGB lighting.",
+      "thumbnail": "https://images.unsplash.com/photo-1593642702821-c8da6771f0c6?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "warrantyMonths": 24,
+      "operatingSystem": "Windows 11",
+      "status": "published",
+      "isFeatured": true,
+      "isVisible": true,
+      "averageRating": 4.9,
+      "reviewCount": 87,
+      "viewCount": 1100,
+      "soldCount": 52,
+      "createdBy": 2,
+      "updatedBy": 2,
+      "createdAt": "2026-03-01T12:00:00Z",
+      "updatedAt": "2026-03-10T09:20:00Z",
+      "price": 89990000,
+      "oldPrice": 99990000,
+      "stock": 5
+    },
+    {
+      "id": 9,
+      "name": "ASUS ZenBook 14 OLED",
+      "slug": "asus-zenbook-14-oled",
+      "brandId": 3,
+      "categoryId": 2,
+      "shortDescription": "Sleek ultrabook with stunning OLED display",
+      "description": "ASUS ZenBook 14 OLED features a gorgeous 2.8K OLED display, Intel Core Ultra processor, and incredibly thin profile perfect for mobile professionals.",
+      "thumbnail": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=1600&q=95",
+      "warrantyMonths": 12,
+      "operatingSystem": "Windows 11",
+      "status": "published",
+      "isFeatured": false,
+      "isVisible": true,
+      "averageRating": 4.7,
+      "reviewCount": 143,
+      "viewCount": 760,
+      "soldCount": 98,
+      "createdBy": 2,
+      "updatedBy": 2,
+      "createdAt": "2026-03-01T12:15:00Z",
+      "updatedAt": "2026-03-10T09:25:00Z",
+      "price": 32990000,
+      "oldPrice": 36990000,
+      "stock": 14
+    },
+    {
+      "id": 10,
+      "name": "Lenovo Legion Pro 7",
+      "slug": "lenovo-legion-pro-7",
+      "brandId": 4,
+      "categoryId": 1,
+      "shortDescription": "Flagship gaming laptop with AI-powered performance",
+      "description": "Lenovo Legion Pro 7 features AMD Ryzen 9, RTX 4080, and LA AI chips that dynamically optimize performance for the ultimate gaming experience.",
+      "thumbnail": "https://images.unsplash.com/photo-1593642702821-c8da6771f0c6?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "warrantyMonths": 24,
+      "operatingSystem": "Windows 11",
+      "status": "published",
+      "isFeatured": true,
+      "isVisible": true,
+      "averageRating": 4.8,
+      "reviewCount": 211,
+      "viewCount": 1350,
+      "soldCount": 78,
+      "createdBy": 2,
+      "updatedBy": 2,
+      "createdAt": "2026-03-01T12:30:00Z",
+      "updatedAt": "2026-03-10T09:30:00Z",
+      "price": 64990000,
+      "oldPrice": 71990000,
+      "stock": 8
+    },
+    {
+      "id": 11,
+      "name": "HP Omen 17",
+      "slug": "hp-omen-17",
+      "brandId": 5,
+      "categoryId": 1,
+      "shortDescription": "Big screen gaming beast for competitive gamers",
+      "description": "HP Omen 17 offers a massive 17.3 inch display with 240Hz refresh rate, Intel Core i7, and RTX 4070 for smooth high-FPS gaming sessions.",
+      "thumbnail": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "warrantyMonths": 24,
+      "operatingSystem": "Windows 11",
+      "status": "published",
+      "isFeatured": false,
+      "isVisible": true,
+      "averageRating": 4.6,
+      "reviewCount": 76,
+      "viewCount": 580,
+      "soldCount": 41,
+      "createdBy": 2,
+      "updatedBy": 2,
+      "createdAt": "2026-03-01T12:45:00Z",
+      "updatedAt": "2026-03-10T09:35:00Z",
+      "price": 45990000,
+      "oldPrice": 49990000,
+      "stock": 11
+    },
+    {
+      "id": 12,
+      "name": "Dell Inspiron 15",
+      "slug": "dell-inspiron-15",
+      "brandId": 2,
+      "categoryId": 3,
+      "shortDescription": "Reliable everyday laptop for home and office",
+      "description": "Dell Inspiron 15 is a dependable laptop for daily tasks, featuring Intel Core i5, FHD display, and a comfortable keyboard for extended work sessions.",
+      "thumbnail": "https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "warrantyMonths": 12,
+      "operatingSystem": "Windows 11",
+      "status": "published",
+      "isFeatured": false,
+      "isVisible": true,
+      "averageRating": 4.5,
+      "reviewCount": 423,
+      "viewCount": 2100,
+      "soldCount": 312,
+      "createdBy": 2,
+      "updatedBy": 2,
+      "createdAt": "2026-03-01T13:00:00Z",
+      "updatedAt": "2026-03-10T09:40:00Z",
+      "price": 18990000,
+      "oldPrice": 21990000,
+      "stock": 25
+    },
+    {
+      "id": 13,
+      "name": "ASUS ProArt Studiobook 16",
+      "slug": "asus-proart-studiobook-16",
+      "brandId": 3,
+      "categoryId": 5,
+      "shortDescription": "Professional creative workstation with OLED",
+      "description": "ASUS ProArt Studiobook 16 is designed for creative professionals with Intel Xeon, RTX 4070, OLED 3.2K display, and the ASUS Dial for precise creative control.",
+      "thumbnail": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "warrantyMonths": 24,
+      "operatingSystem": "Windows 11 Pro",
+      "status": "published",
+      "isFeatured": true,
+      "isVisible": true,
+      "averageRating": 4.9,
+      "reviewCount": 54,
+      "viewCount": 420,
+      "soldCount": 29,
+      "createdBy": 2,
+      "updatedBy": 2,
+      "createdAt": "2026-03-01T13:15:00Z",
+      "updatedAt": "2026-03-10T09:45:00Z",
+      "price": 79990000,
+      "oldPrice": 87990000,
+      "stock": 6
+    },
+    {
+      "id": 14,
+      "name": "Lenovo IdeaPad Gaming 3",
+      "slug": "lenovo-ideapad-gaming-3",
+      "brandId": 4,
+      "categoryId": 1,
+      "shortDescription": "Affordable gaming laptop for casual gamers",
+      "description": "Lenovo IdeaPad Gaming 3 offers solid gaming performance at an accessible price with GTX 1660Ti, 144Hz display, and reliable thermal management.",
+      "thumbnail": "https://images.unsplash.com/photo-1593642702821-c8da6771f0c6?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "warrantyMonths": 12,
+      "operatingSystem": "Windows 11",
+      "status": "published",
+      "isFeatured": false,
+      "isVisible": true,
+      "averageRating": 4.4,
+      "reviewCount": 189,
+      "viewCount": 920,
+      "soldCount": 145,
+      "createdBy": 2,
+      "updatedBy": 2,
+      "createdAt": "2026-03-01T13:30:00Z",
+      "updatedAt": "2026-03-10T09:50:00Z",
+      "price": 27990000,
+      "oldPrice": 31990000,
+      "stock": 18
+    },
+    {
+      "id": 15,
+      "name": "HP Pavilion Plus 14",
+      "slug": "hp-pavilion-plus-14",
+      "brandId": 5,
+      "categoryId": 5,
+      "shortDescription": "Stylish creator laptop with 90Hz OLED display",
+      "description": "HP Pavilion Plus 14 combines elegant design with powerful performance, featuring a 2.8K 90Hz OLED display and 13th Gen Intel Core i7 for creators.",
+      "thumbnail": "https://images.unsplash.com/photo-1546776310-eef45dd6d63c?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "warrantyMonths": 12,
+      "operatingSystem": "Windows 11",
+      "status": "published",
+      "isFeatured": false,
+      "isVisible": true,
+      "averageRating": 4.6,
+      "reviewCount": 92,
+      "viewCount": 540,
+      "soldCount": 67,
+      "createdBy": 2,
+      "updatedBy": 2,
+      "createdAt": "2026-03-01T13:45:00Z",
+      "updatedAt": "2026-03-10T09:55:00Z",
+      "price": 31990000,
+      "oldPrice": 35990000,
+      "stock": 13
+    },
+    {
+      "id": 16,
+      "name": "MacBook Air 13",
+      "slug": "macbook-air-13",
+      "brandId": 1,
+      "categoryId": 4,
+      "shortDescription": "Super light Apple laptop for students and travelers",
+      "description": "MacBook Air 13 with M3 chip delivers exceptional speed and power efficiency in the world's thinnest 13-inch laptop, perfect for on-the-go productivity.",
+      "thumbnail": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=1600&q=95",
+      "warrantyMonths": 12,
+      "operatingSystem": "macOS",
+      "status": "published",
+      "isFeatured": true,
+      "isVisible": true,
+      "averageRating": 4.8,
+      "reviewCount": 456,
+      "viewCount": 2200,
+      "soldCount": 378,
+      "createdBy": 2,
+      "updatedBy": 2,
+      "createdAt": "2026-03-01T14:00:00Z",
+      "updatedAt": "2026-03-10T10:00:00Z",
+      "price": 27990000,
+      "oldPrice": 31990000,
+      "stock": 22
+    }
+  ],
+  "productVariants": [
+    {
+      "id": 1,
+      "productId": 1,
+      "sku": "MBP16-M3MAX-36GB-1TB",
+      "name": "MacBook Pro 16 / M3 Max / 36GB / 1TB",
+      "price": 89990000,
+      "oldPrice": 99990000,
+      "stockQuantity": 8,
+      "reservedQuantity": 1,
+      "availableQuantity": 7,
+      "soldQuantity": 24,
+      "serialTracking": true,
+      "status": "active",
+      "isDefault": true,
+      "createdAt": "2026-03-01T11:30:00Z",
+      "updatedAt": "2026-03-10T08:10:00Z"
+    },
+    {
+      "id": 2,
+      "productId": 1,
+      "sku": "MBP16-M3PRO-18GB-512GB",
+      "name": "MacBook Pro 16 / M3 Pro / 18GB / 512GB",
+      "price": 69990000,
+      "oldPrice": 75990000,
+      "stockQuantity": 10,
+      "reservedQuantity": 0,
+      "availableQuantity": 10,
+      "soldQuantity": 15,
+      "serialTracking": true,
+      "status": "active",
+      "isDefault": false,
+      "createdAt": "2026-03-01T11:35:00Z",
+      "updatedAt": "2026-03-10T08:10:00Z"
+    },
+    {
+      "id": 3,
+      "productId": 2,
+      "sku": "XPS15-I7-16GB-512GB-4050",
+      "name": "Dell XPS 15 / i7 / 16GB / 512GB / RTX 4050",
+      "price": 54990000,
+      "oldPrice": 59990000,
+      "stockQuantity": 12,
+      "reservedQuantity": 2,
+      "availableQuantity": 10,
+      "soldQuantity": 33,
+      "serialTracking": true,
+      "status": "active",
+      "isDefault": true,
+      "createdAt": "2026-03-01T11:40:00Z",
+      "updatedAt": "2026-03-10T08:40:00Z"
+    },
+    {
+      "id": 4,
+      "productId": 3,
+      "sku": "ROGG16-I9-16GB-1TB-4070",
+      "name": "ASUS ROG Strix G16 / i9 / 16GB / 1TB / RTX 4070",
+      "price": 52990000,
+      "oldPrice": 58990000,
+      "stockQuantity": 15,
+      "reservedQuantity": 3,
+      "availableQuantity": 12,
+      "soldQuantity": 41,
+      "serialTracking": true,
+      "status": "active",
+      "isDefault": true,
+      "createdAt": "2026-03-01T11:45:00Z",
+      "updatedAt": "2026-03-10T09:00:00Z"
+    },
+    {
+      "id": 5,
+      "productId": 4,
+      "sku": "X1C-I7-16GB-512GB",
+      "name": "ThinkPad X1 Carbon / i7 / 16GB / 512GB",
+      "price": 48990000,
+      "oldPrice": 52990000,
+      "stockQuantity": 9,
+      "reservedQuantity": 1,
+      "availableQuantity": 8,
+      "soldQuantity": 22,
+      "serialTracking": true,
+      "status": "active",
+      "isDefault": true,
+      "createdAt": "2026-03-01T11:50:00Z",
+      "updatedAt": "2026-03-10T09:05:00Z"
+    },
+    {
+      "id": 6,
+      "productId": 5,
+      "sku": "SPECTRE14-I7-16GB-1TB",
+      "name": "HP Spectre x360 14 / i7 / 16GB / 1TB",
+      "price": 42990000,
+      "oldPrice": 47990000,
+      "stockQuantity": 7,
+      "reservedQuantity": 0,
+      "availableQuantity": 7,
+      "soldQuantity": 11,
+      "serialTracking": true,
+      "status": "active",
+      "isDefault": true,
+      "createdAt": "2026-03-01T11:55:00Z",
+      "updatedAt": "2026-03-10T09:05:00Z"
+    },
+    {
+      "id": 7,
+      "productId": 6,
+      "sku": "MBA15-M3-8GB-256GB",
+      "name": "MacBook Air 15 / M3 / 8GB / 256GB",
+      "price": 35990000,
+      "oldPrice": 39990000,
+      "stockQuantity": 20,
+      "reservedQuantity": 4,
+      "availableQuantity": 16,
+      "soldQuantity": 58,
+      "serialTracking": true,
+      "status": "active",
+      "isDefault": true,
+      "createdAt": "2026-03-01T12:00:00Z",
+      "updatedAt": "2026-03-10T09:10:00Z"
+    },
+    {
+      "id": 8,
+      "productId": 7,
+      "sku": "MBP14-M3-18GB-512GB",
+      "name": "MacBook Pro 14 / M3 / 18GB / 512GB",
+      "price": 49990000,
+      "oldPrice": 54990000,
+      "stockQuantity": 10,
+      "reservedQuantity": 1,
+      "availableQuantity": 9,
+      "soldQuantity": 34,
+      "serialTracking": true,
+      "status": "active",
+      "isDefault": true,
+      "createdAt": "2026-03-01T12:05:00Z",
+      "updatedAt": "2026-03-10T09:15:00Z"
+    },
+    {
+      "id": 9,
+      "productId": 7,
+      "sku": "MBP14-M3PRO-36GB-1TB",
+      "name": "MacBook Pro 14 / M3 Pro / 36GB / 1TB",
+      "price": 62990000,
+      "oldPrice": 67990000,
+      "stockQuantity": 6,
+      "reservedQuantity": 0,
+      "availableQuantity": 6,
+      "soldQuantity": 18,
+      "serialTracking": true,
+      "status": "active",
+      "isDefault": false,
+      "createdAt": "2026-03-01T12:10:00Z",
+      "updatedAt": "2026-03-10T09:15:00Z"
+    },
+    {
+      "id": 10,
+      "productId": 8,
+      "sku": "AWX16-I9-32GB-1TB-4090",
+      "name": "Alienware x16 / i9 / 32GB / 1TB / RTX 4090",
+      "price": 89990000,
+      "oldPrice": 99990000,
+      "stockQuantity": 5,
+      "reservedQuantity": 0,
+      "availableQuantity": 5,
+      "soldQuantity": 12,
+      "serialTracking": true,
+      "status": "active",
+      "isDefault": true,
+      "createdAt": "2026-03-01T12:20:00Z",
+      "updatedAt": "2026-03-10T09:20:00Z"
+    },
+    {
+      "id": 11,
+      "productId": 9,
+      "sku": "ZEN14-I7-16GB-512GB-OLED",
+      "name": "ZenBook 14 OLED / i7 / 16GB / 512GB",
+      "price": 32990000,
+      "oldPrice": 36990000,
+      "stockQuantity": 14,
+      "reservedQuantity": 0,
+      "availableQuantity": 14,
+      "soldQuantity": 28,
+      "serialTracking": true,
+      "status": "active",
+      "isDefault": true,
+      "createdAt": "2026-03-01T12:25:00Z",
+      "updatedAt": "2026-03-10T09:25:00Z"
+    },
+    {
+      "id": 12,
+      "productId": 9,
+      "sku": "ZEN14-I9-32GB-1TB-OLED",
+      "name": "ZenBook 14 OLED / i9 / 32GB / 1TB",
+      "price": 41990000,
+      "oldPrice": 45990000,
+      "stockQuantity": 8,
+      "reservedQuantity": 0,
+      "availableQuantity": 8,
+      "soldQuantity": 15,
+      "serialTracking": true,
+      "status": "active",
+      "isDefault": false,
+      "createdAt": "2026-03-01T12:30:00Z",
+      "updatedAt": "2026-03-10T09:25:00Z"
+    },
+    {
+      "id": 13,
+      "productId": 10,
+      "sku": "LEGION7-R9-32GB-1TB-4080",
+      "name": "Legion Pro 7 / Ryzen 9 / 32GB / 1TB / RTX 4080",
+      "price": 64990000,
+      "oldPrice": 71990000,
+      "stockQuantity": 8,
+      "reservedQuantity": 0,
+      "availableQuantity": 8,
+      "soldQuantity": 22,
+      "serialTracking": true,
+      "status": "active",
+      "isDefault": true,
+      "createdAt": "2026-03-01T12:40:00Z",
+      "updatedAt": "2026-03-10T09:30:00Z"
+    },
+    {
+      "id": 14,
+      "productId": 10,
+      "sku": "LEGION7-I9-32GB-2TB-4090",
+      "name": "Legion Pro 7 / Intel i9 / 32GB / 2TB / RTX 4090",
+      "price": 74990000,
+      "oldPrice": 81990000,
+      "stockQuantity": 5,
+      "reservedQuantity": 1,
+      "availableQuantity": 4,
+      "soldQuantity": 10,
+      "serialTracking": true,
+      "status": "active",
+      "isDefault": false,
+      "createdAt": "2026-03-01T12:45:00Z",
+      "updatedAt": "2026-03-10T09:30:00Z"
+    },
+    {
+      "id": 15,
+      "productId": 11,
+      "sku": "OMEN17-I7-16GB-512GB-4070",
+      "name": "OMEN 17 / i7 / 16GB / 512GB / RTX 4070",
+      "price": 45990000,
+      "oldPrice": 49990000,
+      "stockQuantity": 11,
+      "reservedQuantity": 0,
+      "availableQuantity": 11,
+      "soldQuantity": 16,
+      "serialTracking": true,
+      "status": "active",
+      "isDefault": true,
+      "createdAt": "2026-03-01T12:55:00Z",
+      "updatedAt": "2026-03-10T09:35:00Z"
+    },
+    {
+      "id": 16,
+      "productId": 12,
+      "sku": "INSP15-I5-8GB-256GB",
+      "name": "Inspiron 15 / i5 / 8GB / 256GB",
+      "price": 18990000,
+      "oldPrice": 21990000,
+      "stockQuantity": 25,
+      "reservedQuantity": 0,
+      "availableQuantity": 25,
+      "soldQuantity": 82,
+      "serialTracking": true,
+      "status": "active",
+      "isDefault": true,
+      "createdAt": "2026-03-01T13:10:00Z",
+      "updatedAt": "2026-03-10T09:40:00Z"
+    },
+    {
+      "id": 17,
+      "productId": 12,
+      "sku": "INSP15-I5-16GB-512GB",
+      "name": "Inspiron 15 / i5 / 16GB / 512GB",
+      "price": 22990000,
+      "oldPrice": 25990000,
+      "stockQuantity": 15,
+      "reservedQuantity": 0,
+      "availableQuantity": 15,
+      "soldQuantity": 45,
+      "serialTracking": true,
+      "status": "active",
+      "isDefault": false,
+      "createdAt": "2026-03-01T13:15:00Z",
+      "updatedAt": "2026-03-10T09:40:00Z"
+    },
+    {
+      "id": 18,
+      "productId": 13,
+      "sku": "PA16-XEON-64GB-2TB-4070",
+      "name": "ProArt Studiobook 16 / Xeon / 64GB / 2TB / RTX 4070",
+      "price": 79990000,
+      "oldPrice": 87990000,
+      "stockQuantity": 6,
+      "reservedQuantity": 0,
+      "availableQuantity": 6,
+      "soldQuantity": 9,
+      "serialTracking": true,
+      "status": "active",
+      "isDefault": true,
+      "createdAt": "2026-03-01T13:25:00Z",
+      "updatedAt": "2026-03-10T09:45:00Z"
+    },
+    {
+      "id": 19,
+      "productId": 14,
+      "sku": "IPG3-I5-8GB-512GB-1660TI",
+      "name": "IdeaPad Gaming 3 / i5 / 8GB / 512GB / GTX 1660Ti",
+      "price": 27990000,
+      "oldPrice": 31990000,
+      "stockQuantity": 18,
+      "reservedQuantity": 0,
+      "availableQuantity": 18,
+      "soldQuantity": 45,
+      "serialTracking": true,
+      "status": "active",
+      "isDefault": true,
+      "createdAt": "2026-03-01T13:40:00Z",
+      "updatedAt": "2026-03-10T09:50:00Z"
+    },
+    {
+      "id": 20,
+      "productId": 15,
+      "sku": "PVL14-I7-16GB-512GB-OLED",
+      "name": "Pavilion Plus 14 / i7 / 16GB / 512GB / OLED",
+      "price": 31990000,
+      "oldPrice": 35990000,
+      "stockQuantity": 13,
+      "reservedQuantity": 0,
+      "availableQuantity": 13,
+      "soldQuantity": 21,
+      "serialTracking": true,
+      "status": "active",
+      "isDefault": true,
+      "createdAt": "2026-03-01T13:55:00Z",
+      "updatedAt": "2026-03-10T09:55:00Z"
+    },
+    {
+      "id": 21,
+      "productId": 16,
+      "sku": "MBA13-M3-8GB-256GB",
+      "name": "MacBook Air 13 / M3 / 8GB / 256GB",
+      "price": 27990000,
+      "oldPrice": 31990000,
+      "stockQuantity": 22,
+      "reservedQuantity": 0,
+      "availableQuantity": 22,
+      "soldQuantity": 78,
+      "serialTracking": true,
+      "status": "active",
+      "isDefault": true,
+      "createdAt": "2026-03-01T14:10:00Z",
+      "updatedAt": "2026-03-10T10:00:00Z"
+    },
+    {
+      "id": 22,
+      "productId": 16,
+      "sku": "MBA13-M3-16GB-512GB",
+      "name": "MacBook Air 13 / M3 / 16GB / 512GB",
+      "price": 34990000,
+      "oldPrice": 38990000,
+      "stockQuantity": 14,
+      "reservedQuantity": 0,
+      "availableQuantity": 14,
+      "soldQuantity": 32,
+      "serialTracking": true,
+      "status": "active",
+      "isDefault": false,
+      "createdAt": "2026-03-01T14:15:00Z",
+      "updatedAt": "2026-03-10T10:00:00Z"
+    }
+  ],
+  "productImages": [
+    {
+      "id": 8,
+      "productId": 1,
+      "imageUrl": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "isPrimary": true,
+      "sortOrder": 1
+    },
+    {
+      "id": 9,
+      "productId": 1,
+      "imageUrl": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=1600&q=95",
+      "isPrimary": false,
+      "sortOrder": 2
+    },
+    {
+      "id": 10,
+      "productId": 1,
+      "imageUrl": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "isPrimary": false,
+      "sortOrder": 3
+    },
+    {
+      "id": 11,
+      "productId": 2,
+      "imageUrl": "https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "isPrimary": true,
+      "sortOrder": 1
+    },
+    {
+      "id": 12,
+      "productId": 2,
+      "imageUrl": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "isPrimary": false,
+      "sortOrder": 2
+    },
+    {
+      "id": 13,
+      "productId": 3,
+      "imageUrl": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "isPrimary": true,
+      "sortOrder": 1
+    },
+    {
+      "id": 14,
+      "productId": 3,
+      "imageUrl": "https://images.unsplash.com/photo-1593642702821-c8da6771f0c6?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "isPrimary": false,
+      "sortOrder": 2
+    },
+    {
+      "id": 15,
+      "productId": 4,
+      "imageUrl": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=1600&q=95",
+      "isPrimary": true,
+      "sortOrder": 1
+    },
+    {
+      "id": 16,
+      "productId": 4,
+      "imageUrl": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "isPrimary": false,
+      "sortOrder": 2
+    },
+    {
+      "id": 17,
+      "productId": 5,
+      "imageUrl": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "isPrimary": true,
+      "sortOrder": 1
+    },
+    {
+      "id": 18,
+      "productId": 5,
+      "imageUrl": "https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "isPrimary": false,
+      "sortOrder": 2
+    },
+    {
+      "id": 19,
+      "productId": 6,
+      "imageUrl": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "isPrimary": true,
+      "sortOrder": 1
+    },
+    {
+      "id": 20,
+      "productId": 6,
+      "imageUrl": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "isPrimary": false,
+      "sortOrder": 2
+    },
+    {
+      "id": 21,
+      "productId": 7,
+      "imageUrl": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=1600&q=95",
+      "isPrimary": true,
+      "sortOrder": 1
+    },
+    {
+      "id": 22,
+      "productId": 7,
+      "imageUrl": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "isPrimary": false,
+      "sortOrder": 2
+    },
+    {
+      "id": 23,
+      "productId": 8,
+      "imageUrl": "https://images.unsplash.com/photo-1593642702821-c8da6771f0c6?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "isPrimary": true,
+      "sortOrder": 1
+    },
+    {
+      "id": 24,
+      "productId": 8,
+      "imageUrl": "https://images.unsplash.com/photo-1593642702821-c8da6771f0c6?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "isPrimary": false,
+      "sortOrder": 2
+    },
+    {
+      "id": 25,
+      "productId": 9,
+      "imageUrl": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "isPrimary": true,
+      "sortOrder": 1
+    },
+    {
+      "id": 26,
+      "productId": 9,
+      "imageUrl": "https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "isPrimary": false,
+      "sortOrder": 2
+    },
+    {
+      "id": 27,
+      "productId": 10,
+      "imageUrl": "https://images.unsplash.com/photo-1593642702821-c8da6771f0c6?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "isPrimary": true,
+      "sortOrder": 1
+    },
+    {
+      "id": 28,
+      "productId": 10,
+      "imageUrl": "https://images.unsplash.com/photo-1593642702821-c8da6771f0c6?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "isPrimary": false,
+      "sortOrder": 2
+    },
+    {
+      "id": 29,
+      "productId": 11,
+      "imageUrl": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "isPrimary": true,
+      "sortOrder": 1
+    },
+    {
+      "id": 30,
+      "productId": 11,
+      "imageUrl": "https://images.unsplash.com/photo-1593642702821-c8da6771f0c6?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "isPrimary": false,
+      "sortOrder": 2
+    },
+    {
+      "id": 31,
+      "productId": 12,
+      "imageUrl": "https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "isPrimary": true,
+      "sortOrder": 1
+    },
+    {
+      "id": 32,
+      "productId": 12,
+      "imageUrl": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "isPrimary": false,
+      "sortOrder": 2
+    },
+    {
+      "id": 33,
+      "productId": 13,
+      "imageUrl": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "isPrimary": true,
+      "sortOrder": 1
+    },
+    {
+      "id": 34,
+      "productId": 13,
+      "imageUrl": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "isPrimary": false,
+      "sortOrder": 2
+    },
+    {
+      "id": 35,
+      "productId": 14,
+      "imageUrl": "https://images.unsplash.com/photo-1593642702821-c8da6771f0c6?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "isPrimary": true,
+      "sortOrder": 1
+    },
+    {
+      "id": 36,
+      "productId": 14,
+      "imageUrl": "https://images.unsplash.com/photo-1593642702821-c8da6771f0c6?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "isPrimary": false,
+      "sortOrder": 2
+    },
+    {
+      "id": 37,
+      "productId": 15,
+      "imageUrl": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "isPrimary": true,
+      "sortOrder": 1
+    },
+    {
+      "id": 38,
+      "productId": 15,
+      "imageUrl": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "isPrimary": false,
+      "sortOrder": 2
+    },
+    {
+      "id": 39,
+      "productId": 16,
+      "imageUrl": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=1600&q=95",
+      "isPrimary": true,
+      "sortOrder": 1
+    },
+    {
+      "id": 40,
+      "productId": 16,
+      "imageUrl": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=4000&q=100&crop=entropy",
+      "isPrimary": false,
+      "sortOrder": 2
+    }
+  ],
+  "productSpecifications": [
+    {
+      "id": 1,
+      "variantId": 1,
+      "cpu": "Apple M3 Max",
+      "ram": "36GB",
+      "storage": "1TB SSD",
+      "display": "16.2 inch Liquid Retina XDR",
+      "gpu": "40-core GPU",
+      "battery": "100Wh",
+      "weight": "2.2 kg",
+      "resolution": "3456x2234",
+      "refreshRate": "120Hz",
+      "color": "Space Black"
+    },
+    {
+      "id": 2,
+      "variantId": 2,
+      "cpu": "Apple M3 Pro",
+      "ram": "18GB",
+      "storage": "512GB SSD",
+      "display": "16.2 inch Liquid Retina XDR",
+      "gpu": "18-core GPU",
+      "battery": "100Wh",
+      "weight": "2.1 kg",
+      "resolution": "3456x2234",
+      "refreshRate": "120Hz",
+      "color": "Silver"
+    },
+    {
+      "id": 3,
+      "variantId": 3,
+      "cpu": "Intel Core i7-13700H",
+      "ram": "16GB DDR5",
+      "storage": "512GB SSD",
+      "display": "15.6 inch OLED",
+      "gpu": "NVIDIA RTX 4050",
+      "battery": "85Wh",
+      "weight": "1.8 kg",
+      "resolution": "3456x2160",
+      "refreshRate": "60Hz",
+      "color": "Platinum Silver"
+    },
+    {
+      "id": 4,
+      "variantId": 4,
+      "cpu": "Intel Core i9-13980HX",
+      "ram": "16GB DDR5",
+      "storage": "1TB SSD",
+      "display": "16 inch FHD+",
+      "gpu": "NVIDIA RTX 4070",
+      "battery": "90Wh",
+      "weight": "2.5 kg",
+      "resolution": "1920x1200",
+      "refreshRate": "165Hz",
+      "color": "Eclipse Gray"
+    },
+    {
+      "id": 5,
+      "variantId": 5,
+      "cpu": "Intel Core i7-1365U vPro",
+      "ram": "16GB LPDDR5",
+      "storage": "512GB SSD",
+      "display": "14 inch 2.8K OLED",
+      "gpu": "Intel Iris Xe",
+      "battery": "57Wh",
+      "weight": "1.12 kg",
+      "resolution": "2880x1800",
+      "refreshRate": "90Hz",
+      "color": "Black"
+    },
+    {
+      "id": 6,
+      "variantId": 6,
+      "cpu": "Intel Core i7-1355U",
+      "ram": "16GB LPDDR4x",
+      "storage": "1TB SSD",
+      "display": "13.5 inch OLED Touch",
+      "gpu": "Intel Iris Xe",
+      "battery": "66Wh",
+      "weight": "1.4 kg",
+      "resolution": "3000x2000",
+      "refreshRate": "60Hz",
+      "color": "Nightfall Black"
+    },
+    {
+      "id": 7,
+      "variantId": 7,
+      "cpu": "Apple M3",
+      "ram": "8GB",
+      "storage": "256GB SSD",
+      "display": "15.3 inch Liquid Retina",
+      "gpu": "8-core GPU",
+      "battery": "66.5Wh",
+      "weight": "1.5 kg",
+      "resolution": "2880x1864",
+      "refreshRate": "60Hz",
+      "color": "Midnight"
+    },
+    {
+      "id": 8,
+      "variantId": 8,
+      "cpu": "Apple M3",
+      "ram": "18GB",
+      "storage": "512GB SSD",
+      "display": "14.2 inch Liquid Retina XDR",
+      "gpu": "10-core GPU",
+      "battery": "70Wh",
+      "weight": "1.6 kg",
+      "resolution": "3024x1964",
+      "refreshRate": "120Hz",
+      "color": "Space Gray"
+    },
+    {
+      "id": 9,
+      "variantId": 9,
+      "cpu": "Apple M3 Pro",
+      "ram": "36GB",
+      "storage": "1TB SSD",
+      "display": "14.2 inch Liquid Retina XDR",
+      "gpu": "18-core GPU",
+      "battery": "70Wh",
+      "weight": "1.6 kg",
+      "resolution": "3024x1964",
+      "refreshRate": "120Hz",
+      "color": "Silver"
+    },
+    {
+      "id": 10,
+      "variantId": 10,
+      "cpu": "Intel Core i9-13980HX",
+      "ram": "32GB DDR5",
+      "storage": "1TB SSD",
+      "display": "16 inch QHD+ 240Hz",
+      "gpu": "NVIDIA RTX 4090",
+      "battery": "90Wh",
+      "weight": "2.7 kg",
+      "resolution": "2560x1600",
+      "refreshRate": "240Hz",
+      "color": "Lunar Silver"
+    },
+    {
+      "id": 11,
+      "variantId": 11,
+      "cpu": "Intel Core Ultra 7",
+      "ram": "16GB LPDDR5",
+      "storage": "512GB SSD",
+      "display": "14 inch 2.8K OLED",
+      "gpu": "Intel Arc Graphics",
+      "battery": "75Wh",
+      "weight": "1.3 kg",
+      "resolution": "2880x1800",
+      "refreshRate": "90Hz",
+      "color": "Ponder Blue"
+    },
+    {
+      "id": 12,
+      "variantId": 12,
+      "cpu": "Intel Core Ultra 9",
+      "ram": "32GB LPDDR5",
+      "storage": "1TB SSD",
+      "display": "14 inch 2.8K OLED",
+      "gpu": "Intel Arc Graphics",
+      "battery": "75Wh",
+      "weight": "1.3 kg",
+      "resolution": "2880x1800",
+      "refreshRate": "90Hz",
+      "color": "Ink Gray"
+    },
+    {
+      "id": 13,
+      "variantId": 13,
+      "cpu": "AMD Ryzen 9 7945HX",
+      "ram": "32GB DDR5",
+      "storage": "1TB SSD",
+      "display": "16 inch WQXGA 240Hz",
+      "gpu": "NVIDIA RTX 4080",
+      "battery": "99.99Wh",
+      "weight": "2.5 kg",
+      "resolution": "2560x1600",
+      "refreshRate": "240Hz",
+      "color": "Onyx Gray"
+    },
+    {
+      "id": 14,
+      "variantId": 14,
+      "cpu": "Intel Core i9-14900HX",
+      "ram": "32GB DDR5",
+      "storage": "2TB SSD",
+      "display": "16 inch WQXGA 240Hz",
+      "gpu": "NVIDIA RTX 4090",
+      "battery": "99.99Wh",
+      "weight": "2.6 kg",
+      "resolution": "2560x1600",
+      "refreshRate": "240Hz",
+      "color": "Onyx Gray"
+    },
+    {
+      "id": 15,
+      "variantId": 15,
+      "cpu": "Intel Core i7-13700H",
+      "ram": "16GB DDR5",
+      "storage": "512GB SSD",
+      "display": "17.3 inch FHD 240Hz",
+      "gpu": "NVIDIA RTX 4070",
+      "battery": "83Wh",
+      "weight": "2.8 kg",
+      "resolution": "1920x1080",
+      "refreshRate": "240Hz",
+      "color": "Shadow Black"
+    },
+    {
+      "id": 16,
+      "variantId": 16,
+      "cpu": "Intel Core i5-1335U",
+      "ram": "8GB DDR4",
+      "storage": "256GB SSD",
+      "display": "15.6 inch FHD",
+      "gpu": "Intel Iris Xe",
+      "battery": "54Wh",
+      "weight": "1.8 kg",
+      "resolution": "1920x1080",
+      "refreshRate": "60Hz",
+      "color": "Carbon Black"
+    },
+    {
+      "id": 17,
+      "variantId": 17,
+      "cpu": "Intel Core i5-1335U",
+      "ram": "16GB DDR4",
+      "storage": "512GB SSD",
+      "display": "15.6 inch FHD",
+      "gpu": "Intel Iris Xe",
+      "battery": "54Wh",
+      "weight": "1.8 kg",
+      "resolution": "1920x1080",
+      "refreshRate": "60Hz",
+      "color": "Carbon Black"
+    },
+    {
+      "id": 18,
+      "variantId": 18,
+      "cpu": "Intel Xeon W-13555",
+      "ram": "64GB ECC DDR5",
+      "storage": "2TB SSD",
+      "display": "16 inch 3.2K OLED Touch",
+      "gpu": "NVIDIA RTX 4070",
+      "battery": "90Wh",
+      "weight": "2.4 kg",
+      "resolution": "3200x2000",
+      "refreshRate": "60Hz",
+      "color": "Mineral Black"
+    },
+    {
+      "id": 19,
+      "variantId": 19,
+      "cpu": "Intel Core i5-12450H",
+      "ram": "8GB DDR4",
+      "storage": "512GB SSD",
+      "display": "15.6 inch FHD 120Hz",
+      "gpu": "NVIDIA GTX 1660Ti",
+      "battery": "60Wh",
+      "weight": "2.3 kg",
+      "resolution": "1920x1080",
+      "refreshRate": "120Hz",
+      "color": "Onyx Black"
+    },
+    {
+      "id": 20,
+      "variantId": 20,
+      "cpu": "Intel Core i7-13700H",
+      "ram": "16GB DDR5",
+      "storage": "512GB SSD",
+      "display": "14 inch 2.8K 90Hz OLED Touch",
+      "gpu": "Intel Iris Xe",
+      "battery": "68Wh",
+      "weight": "1.4 kg",
+      "resolution": "2880x1800",
+      "refreshRate": "90Hz",
+      "color": "Natural Silver"
+    },
+    {
+      "id": 21,
+      "variantId": 21,
+      "cpu": "Apple M3",
+      "ram": "8GB",
+      "storage": "256GB SSD",
+      "display": "13.6 inch Liquid Retina",
+      "gpu": "8-core GPU",
+      "battery": "52.6Wh",
+      "weight": "1.2 kg",
+      "resolution": "2560x1664",
+      "refreshRate": "60Hz",
+      "color": "Midnight"
+    },
+    {
+      "id": 22,
+      "variantId": 22,
+      "cpu": "Apple M3",
+      "ram": "16GB",
+      "storage": "512GB SSD",
+      "display": "13.6 inch Liquid Retina",
+      "gpu": "10-core GPU",
+      "battery": "52.6Wh",
+      "weight": "1.2 kg",
+      "resolution": "2560x1664",
+      "refreshRate": "60Hz",
+      "color": "Space Gray"
+    }
+  ],
+  "addresses": [
+    {
+      "id": 1,
+      "userId": 3,
+      "receiverName": "Nguyen Van A",
+      "phone": "0912345678",
+      "province": "TP.HCM",
+      "district": "Quận 1",
+      "ward": "Phường Bến Thành",
+      "street": "123 Nguyễn Trãi",
+      "postalCode": "700000",
+      "isDefault": true,
+      "status": "active",
+      "createdAt": "2026-03-02T09:30:00Z",
+      "updatedAt": "2026-03-02T09:30:00Z"
+    },
+    {
+      "id": 2,
+      "userId": 4,
+      "receiverName": "Tran Thi B",
+      "phone": "0987654321",
+      "province": "Hà Nội",
+      "district": "Cầu Giấy",
+      "ward": "Dịch Vọng",
+      "street": "88 Trần Thái Tông",
+      "postalCode": "100000",
+      "isDefault": true,
+      "status": "active",
+      "createdAt": "2026-03-03T09:30:00Z",
+      "updatedAt": "2026-03-03T09:30:00Z"
+    }
+  ],
+  "carts": [
+    {
+      "id": 1,
+      "userId": 3,
+      "couponCode": "WELCOME500K",
+      "subTotal": 54990000,
+      "discount": 500000,
+      "shippingFee": 50000,
+      "total": 54540000,
+      "status": "active",
+      "updatedAt": "2026-03-10T08:00:00Z"
+    },
+    {
+      "id": 2,
+      "userId": 4,
+      "couponCode": null,
+      "subTotal": 35990000,
+      "discount": 0,
+      "shippingFee": 50000,
+      "total": 36040000,
+      "status": "active",
+      "updatedAt": "2026-03-10T07:50:00Z"
+    }
+  ],
+  "cartItems": [
+    {
+      "id": 1,
+      "cartId": 1,
+      "productId": 2,
+      "variantId": 3,
+      "quantity": 1,
+      "unitPrice": 54990000,
+      "lineTotal": 54990000,
+      "addedAt": "2026-03-10T08:00:00Z"
+    },
+    {
+      "id": 2,
+      "cartId": 2,
+      "productId": 6,
+      "variantId": 7,
+      "quantity": 1,
+      "unitPrice": 35990000,
+      "lineTotal": 35990000,
+      "addedAt": "2026-03-10T07:50:00Z"
+    }
+  ],
+  "wishlists": [
+    {
+      "id": 1,
+      "userId": 3,
+      "status": "active",
+      "createdAt": "2026-03-05T08:00:00Z",
+      "updatedAt": "2026-03-10T08:00:00Z"
+    },
+    {
+      "id": 2,
+      "userId": 4,
+      "status": "active",
+      "createdAt": "2026-03-06T08:00:00Z",
+      "updatedAt": "2026-03-10T07:45:00Z"
+    }
+  ],
+  "wishlistItems": [
+    {
+      "id": 1,
+      "wishlistId": 1,
+      "productId": 1,
+      "createdAt": "2026-03-05T08:10:00Z"
+    },
+    {
+      "id": 2,
+      "wishlistId": 1,
+      "productId": 4,
+      "createdAt": "2026-03-07T08:10:00Z"
+    },
+    {
+      "id": 3,
+      "wishlistId": 2,
+      "productId": 3,
+      "createdAt": "2026-03-09T09:00:00Z"
+    }
+  ],
+  "recentlyViewed": [
+    {
+      "id": 1,
+      "userId": 3,
+      "productId": 1,
+      "viewedAt": "2026-03-10T07:40:00Z"
+    },
+    {
+      "id": 2,
+      "userId": 3,
+      "productId": 2,
+      "viewedAt": "2026-03-10T07:50:00Z"
+    },
+    {
+      "id": 3,
+      "userId": 4,
+      "productId": 6,
+      "viewedAt": "2026-03-10T07:20:00Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "orderCode": "ORD-20260310-0001",
+      "userId": 3,
+      "addressId": 1,
+      "couponCode": "WELCOME500K",
+      "subTotal": 54990000,
+      "discount": 500000,
+      "shippingFee": 50000,
+      "total": 54540000,
+      "paymentMethod": "bank_transfer",
+      "paymentStatus": "paid",
+      "orderStatus": "processing",
+      "shippingStatus": "preparing",
+      "status": "processing",
+      "note": "Please call before delivery",
+      "confirmedBy": 2,
+      "cancelReason": null,
+      "createdAt": "2026-03-10T09:00:00Z",
+      "updatedAt": "2026-03-10T09:30:00Z"
+    },
+    {
+      "id": 2,
+      "orderCode": "ORD-20260309-0002",
+      "userId": 4,
+      "addressId": 2,
+      "couponCode": null,
+      "subTotal": 35990000,
+      "discount": 0,
+      "shippingFee": 50000,
+      "total": 36040000,
+      "paymentMethod": "cod",
+      "paymentStatus": "pending",
+      "orderStatus": "shipping",
+      "shippingStatus": "in_transit",
+      "status": "shipping",
+      "note": "Delivery after 6 PM",
+      "confirmedBy": 2,
+      "cancelReason": null,
+      "createdAt": "2026-03-09T14:00:00Z",
+      "updatedAt": "2026-03-10T06:30:00Z"
+    },
+    {
+      "id": 3,
+      "orderCode": "ORD-20260308-0003",
+      "userId": 3,
+      "addressId": 1,
+      "couponCode": null,
+      "subTotal": 48990000,
+      "discount": 0,
+      "shippingFee": 50000,
+      "total": 49040000,
+      "paymentMethod": "bank_transfer",
+      "paymentStatus": "paid",
+      "orderStatus": "delivered",
+      "shippingStatus": "delivered",
+      "status": "delivered",
+      "note": "Office delivery",
+      "confirmedBy": 2,
+      "cancelReason": null,
+      "createdAt": "2026-03-08T10:30:00Z",
+      "updatedAt": "2026-03-09T16:00:00Z"
+    }
+  ],
+  "orderItems": [
+    {
+      "id": 1,
+      "orderId": 1,
+      "productId": 2,
+      "variantId": 3,
+      "sku": "XPS15-I7-16GB-512GB-4050",
+      "productName": "Dell XPS 15",
+      "variantName": "Dell XPS 15 / i7 / 16GB / 512GB / RTX 4050",
+      "quantity": 1,
+      "unitPrice": 54990000,
+      "lineTotal": 54990000
+    },
+    {
+      "id": 2,
+      "orderId": 2,
+      "productId": 6,
+      "variantId": 7,
+      "sku": "MBA15-M3-8GB-256GB",
+      "productName": "MacBook Air 15",
+      "variantName": "MacBook Air 15 / M3 / 8GB / 256GB",
+      "quantity": 1,
+      "unitPrice": 35990000,
+      "lineTotal": 35990000
+    },
+    {
+      "id": 3,
+      "orderId": 3,
+      "productId": 4,
+      "variantId": 5,
+      "sku": "X1C-I7-16GB-512GB",
+      "productName": "Lenovo ThinkPad X1 Carbon",
+      "variantName": "ThinkPad X1 Carbon / i7 / 16GB / 512GB",
+      "quantity": 1,
+      "unitPrice": 48990000,
+      "lineTotal": 48990000
+    }
+  ],
+  "orderStatusHistories": [
+    {
+      "id": 1,
+      "orderId": 1,
+      "status": "pending",
+      "note": "Order created by customer",
+      "changedBy": 3,
+      "changedAt": "2026-03-10T09:00:00Z"
+    },
+    {
+      "id": 2,
+      "orderId": 1,
+      "status": "processing",
+      "note": "Order confirmed by staff",
+      "changedBy": 2,
+      "changedAt": "2026-03-10T09:30:00Z"
+    },
+    {
+      "id": 3,
+      "orderId": 2,
+      "status": "pending",
+      "note": "Order created by customer",
+      "changedBy": 4,
+      "changedAt": "2026-03-09T14:00:00Z"
+    },
+    {
+      "id": 4,
+      "orderId": 2,
+      "status": "shipping",
+      "note": "Order handed over to carrier",
+      "changedBy": 2,
+      "changedAt": "2026-03-10T06:30:00Z"
+    },
+    {
+      "id": 5,
+      "orderId": 3,
+      "status": "pending",
+      "note": "Order created by customer",
+      "changedBy": 3,
+      "changedAt": "2026-03-08T10:30:00Z"
+    },
+    {
+      "id": 6,
+      "orderId": 3,
+      "status": "processing",
+      "note": "Order confirmed",
+      "changedBy": 2,
+      "changedAt": "2026-03-08T11:00:00Z"
+    },
+    {
+      "id": 7,
+      "orderId": 3,
+      "status": "shipping",
+      "note": "Order in delivery",
+      "changedBy": 2,
+      "changedAt": "2026-03-09T08:30:00Z"
+    },
+    {
+      "id": 8,
+      "orderId": 3,
+      "status": "delivered",
+      "note": "Customer received order",
+      "changedBy": 2,
+      "changedAt": "2026-03-09T16:00:00Z"
+    }
+  ],
+  "payments": [
+    {
+      "id": 1,
+      "orderId": 1,
+      "paymentCode": "PAY-20260310-0001",
+      "method": "bank_transfer",
+      "amount": 54540000,
+      "status": "paid",
+      "paidAt": "2026-03-10T09:05:00Z",
+      "confirmedBy": 2,
+      "createdAt": "2026-03-10T09:00:00Z"
+    },
+    {
+      "id": 2,
+      "orderId": 2,
+      "paymentCode": "PAY-20260309-0002",
+      "method": "cod",
+      "amount": 36040000,
+      "status": "pending",
+      "paidAt": null,
+      "confirmedBy": null,
+      "createdAt": "2026-03-09T14:00:00Z"
+    },
+    {
+      "id": 3,
+      "orderId": 3,
+      "paymentCode": "PAY-20260308-0003",
+      "method": "bank_transfer",
+      "amount": 49040000,
+      "status": "paid",
+      "paidAt": "2026-03-08T10:35:00Z",
+      "confirmedBy": 2,
+      "createdAt": "2026-03-08T10:30:00Z"
+    }
+  ],
+  "paymentTransactions": [
+    {
+      "id": 1,
+      "paymentId": 1,
+      "transactionRef": "TXN-ABC-001",
+      "gateway": "VNPAY",
+      "amount": 54540000,
+      "status": "success",
+      "responseMessage": "Payment successful",
+      "createdAt": "2026-03-10T09:05:00Z"
+    },
+    {
+      "id": 2,
+      "paymentId": 3,
+      "transactionRef": "TXN-ABC-002",
+      "gateway": "MOMO",
+      "amount": 49040000,
+      "status": "success",
+      "responseMessage": "Payment successful",
+      "createdAt": "2026-03-08T10:35:00Z"
+    }
+  ],
+  "shippingLabels": [
+    {
+      "id": 1,
+      "orderId": 1,
+      "labelCode": "SHIP-20260310-0001",
+      "carrier": "GHN",
+      "trackingNumber": "GHN123456789",
+      "status": "preparing",
+      "generatedBy": 2,
+      "createdAt": "2026-03-10T09:40:00Z"
+    },
+    {
+      "id": 2,
+      "orderId": 2,
+      "labelCode": "SHIP-20260309-0002",
+      "carrier": "GHTK",
+      "trackingNumber": "GHTK123456",
+      "status": "in_transit",
+      "generatedBy": 2,
+      "createdAt": "2026-03-09T15:00:00Z"
+    },
+    {
+      "id": 3,
+      "orderId": 3,
+      "labelCode": "SHIP-20260308-0003",
+      "carrier": "GHN",
+      "trackingNumber": "GHN99887766",
+      "status": "delivered",
+      "generatedBy": 2,
+      "createdAt": "2026-03-08T11:20:00Z"
+    }
+  ],
+  "invoices": [
+    {
+      "id": 1,
+      "orderId": 1,
+      "invoiceCode": "INV-20260310-0001",
+      "issuedBy": 2,
+      "issuedAt": "2026-03-10T09:35:00Z",
+      "subTotal": 54990000,
+      "discount": 500000,
+      "shippingFee": 50000,
+      "total": 54540000,
+      "status": "issued"
+    },
+    {
+      "id": 2,
+      "orderId": 2,
+      "invoiceCode": "INV-20260309-0002",
+      "issuedBy": 2,
+      "issuedAt": "2026-03-09T14:20:00Z",
+      "subTotal": 35990000,
+      "discount": 0,
+      "shippingFee": 50000,
+      "total": 36040000,
+      "status": "issued"
+    },
+    {
+      "id": 3,
+      "orderId": 3,
+      "invoiceCode": "INV-20260308-0003",
+      "issuedBy": 2,
+      "issuedAt": "2026-03-08T10:40:00Z",
+      "subTotal": 48990000,
+      "discount": 0,
+      "shippingFee": 50000,
+      "total": 49040000,
+      "status": "paid"
+    }
+  ],
+  "inventories": [
+    {
+      "id": 1,
+      "variantId": 1,
+      "warehouseName": "Main Warehouse",
+      "stockIn": 32,
+      "stockOut": 24,
+      "currentStock": 8,
+      "reservedStock": 1,
+      "availableStock": 7,
+      "status": "active",
+      "lastUpdatedAt": "2026-03-10T08:10:00Z"
+    },
+    {
+      "id": 2,
+      "variantId": 2,
+      "warehouseName": "Main Warehouse",
+      "stockIn": 25,
+      "stockOut": 15,
+      "currentStock": 10,
+      "reservedStock": 0,
+      "availableStock": 10,
+      "status": "active",
+      "lastUpdatedAt": "2026-03-10T08:10:00Z"
+    },
+    {
+      "id": 3,
+      "variantId": 3,
+      "warehouseName": "Main Warehouse",
+      "stockIn": 45,
+      "stockOut": 33,
+      "currentStock": 12,
+      "reservedStock": 2,
+      "availableStock": 10,
+      "status": "active",
+      "lastUpdatedAt": "2026-03-10T08:40:00Z"
+    },
+    {
+      "id": 4,
+      "variantId": 4,
+      "warehouseName": "Main Warehouse",
+      "stockIn": 60,
+      "stockOut": 41,
+      "currentStock": 19,
+      "reservedStock": 3,
+      "availableStock": 16,
+      "status": "active",
+      "lastUpdatedAt": "2026-03-10T09:00:00Z"
+    },
+    {
+      "id": 5,
+      "variantId": 5,
+      "warehouseName": "Main Warehouse",
+      "stockIn": 31,
+      "stockOut": 22,
+      "currentStock": 9,
+      "reservedStock": 1,
+      "availableStock": 8,
+      "status": "active",
+      "lastUpdatedAt": "2026-03-10T09:05:00Z"
+    },
+    {
+      "id": 6,
+      "variantId": 6,
+      "warehouseName": "Main Warehouse",
+      "stockIn": 18,
+      "stockOut": 11,
+      "currentStock": 7,
+      "reservedStock": 0,
+      "availableStock": 7,
+      "status": "active",
+      "lastUpdatedAt": "2026-03-10T09:05:00Z"
+    },
+    {
+      "id": 7,
+      "variantId": 7,
+      "warehouseName": "Main Warehouse",
+      "stockIn": 82,
+      "stockOut": 58,
+      "currentStock": 24,
+      "reservedStock": 4,
+      "availableStock": 20,
+      "status": "active",
+      "lastUpdatedAt": "2026-03-10T09:10:00Z"
+    },
+    {
+      "id": 8,
+      "variantId": 8,
+      "warehouseName": "Main Warehouse",
+      "stockIn": 44,
+      "stockOut": 34,
+      "currentStock": 10,
+      "reservedStock": 1,
+      "availableStock": 9,
+      "status": "active",
+      "lastUpdatedAt": "2026-03-10T09:15:00Z"
+    },
+    {
+      "id": 9,
+      "variantId": 9,
+      "warehouseName": "Main Warehouse",
+      "stockIn": 24,
+      "stockOut": 18,
+      "currentStock": 6,
+      "reservedStock": 0,
+      "availableStock": 6,
+      "status": "active",
+      "lastUpdatedAt": "2026-03-10T09:15:00Z"
+    },
+    {
+      "id": 10,
+      "variantId": 10,
+      "warehouseName": "Main Warehouse",
+      "stockIn": 17,
+      "stockOut": 12,
+      "currentStock": 5,
+      "reservedStock": 0,
+      "availableStock": 5,
+      "status": "active",
+      "lastUpdatedAt": "2026-03-10T09:20:00Z"
+    },
+    {
+      "id": 11,
+      "variantId": 11,
+      "warehouseName": "Main Warehouse",
+      "stockIn": 42,
+      "stockOut": 28,
+      "currentStock": 14,
+      "reservedStock": 0,
+      "availableStock": 14,
+      "status": "active",
+      "lastUpdatedAt": "2026-03-10T09:25:00Z"
+    },
+    {
+      "id": 12,
+      "variantId": 12,
+      "warehouseName": "Main Warehouse",
+      "stockIn": 23,
+      "stockOut": 15,
+      "currentStock": 8,
+      "reservedStock": 0,
+      "availableStock": 8,
+      "status": "active",
+      "lastUpdatedAt": "2026-03-10T09:25:00Z"
+    },
+    {
+      "id": 13,
+      "variantId": 13,
+      "warehouseName": "Main Warehouse",
+      "stockIn": 30,
+      "stockOut": 22,
+      "currentStock": 8,
+      "reservedStock": 0,
+      "availableStock": 8,
+      "status": "active",
+      "lastUpdatedAt": "2026-03-10T09:30:00Z"
+    },
+    {
+      "id": 14,
+      "variantId": 14,
+      "warehouseName": "Main Warehouse",
+      "stockIn": 16,
+      "stockOut": 10,
+      "currentStock": 6,
+      "reservedStock": 1,
+      "availableStock": 5,
+      "status": "active",
+      "lastUpdatedAt": "2026-03-10T09:30:00Z"
+    },
+    {
+      "id": 15,
+      "variantId": 15,
+      "warehouseName": "Main Warehouse",
+      "stockIn": 27,
+      "stockOut": 16,
+      "currentStock": 11,
+      "reservedStock": 0,
+      "availableStock": 11,
+      "status": "active",
+      "lastUpdatedAt": "2026-03-10T09:35:00Z"
+    },
+    {
+      "id": 16,
+      "variantId": 16,
+      "warehouseName": "Main Warehouse",
+      "stockIn": 107,
+      "stockOut": 82,
+      "currentStock": 25,
+      "reservedStock": 0,
+      "availableStock": 25,
+      "status": "active",
+      "lastUpdatedAt": "2026-03-10T09:40:00Z"
+    },
+    {
+      "id": 17,
+      "variantId": 17,
+      "warehouseName": "Main Warehouse",
+      "stockIn": 60,
+      "stockOut": 45,
+      "currentStock": 15,
+      "reservedStock": 0,
+      "availableStock": 15,
+      "status": "active",
+      "lastUpdatedAt": "2026-03-10T09:40:00Z"
+    },
+    {
+      "id": 18,
+      "variantId": 18,
+      "warehouseName": "Main Warehouse",
+      "stockIn": 15,
+      "stockOut": 9,
+      "currentStock": 6,
+      "reservedStock": 0,
+      "availableStock": 6,
+      "status": "active",
+      "lastUpdatedAt": "2026-03-10T09:45:00Z"
+    },
+    {
+      "id": 19,
+      "variantId": 19,
+      "warehouseName": "Main Warehouse",
+      "stockIn": 63,
+      "stockOut": 45,
+      "currentStock": 18,
+      "reservedStock": 0,
+      "availableStock": 18,
+      "status": "active",
+      "lastUpdatedAt": "2026-03-10T09:50:00Z"
+    },
+    {
+      "id": 20,
+      "variantId": 20,
+      "warehouseName": "Main Warehouse",
+      "stockIn": 34,
+      "stockOut": 21,
+      "currentStock": 13,
+      "reservedStock": 0,
+      "availableStock": 13,
+      "status": "active",
+      "lastUpdatedAt": "2026-03-10T09:55:00Z"
+    },
+    {
+      "id": 21,
+      "variantId": 21,
+      "warehouseName": "Main Warehouse",
+      "stockIn": 100,
+      "stockOut": 78,
+      "currentStock": 22,
+      "reservedStock": 0,
+      "availableStock": 22,
+      "status": "active",
+      "lastUpdatedAt": "2026-03-10T10:00:00Z"
+    },
+    {
+      "id": 22,
+      "variantId": 22,
+      "warehouseName": "Main Warehouse",
+      "stockIn": 46,
+      "stockOut": 32,
+      "currentStock": 14,
+      "reservedStock": 0,
+      "availableStock": 14,
+      "status": "active",
+      "lastUpdatedAt": "2026-03-10T10:00:00Z"
+    }
+  ],
+  "inventoryTransactions": [
+    {
+      "id": 1,
+      "variantId": 3,
+      "type": "stock_in",
+      "quantity": 20,
+      "referenceCode": "GRN-20260301-001",
+      "note": "Initial stock receipt",
+      "status": "completed",
+      "createdBy": 2,
+      "createdAt": "2026-03-01T12:30:00Z"
+    },
+    {
+      "id": 2,
+      "variantId": 3,
+      "type": "reserve",
+      "quantity": 1,
+      "referenceCode": "ORD-20260310-0001",
+      "note": "Reserved for order",
+      "status": "completed",
+      "createdBy": 2,
+      "createdAt": "2026-03-10T09:20:00Z"
+    },
+    {
+      "id": 3,
+      "variantId": 7,
+      "type": "reserve",
+      "quantity": 1,
+      "referenceCode": "ORD-20260309-0002",
+      "note": "Reserved for order",
+      "status": "completed",
+      "createdBy": 2,
+      "createdAt": "2026-03-09T14:10:00Z"
+    },
+    {
+      "id": 4,
+      "variantId": 5,
+      "type": "stock_out",
+      "quantity": 1,
+      "referenceCode": "ORD-20260308-0003",
+      "note": "Shipped to customer",
+      "status": "completed",
+      "createdBy": 2,
+      "createdAt": "2026-03-09T08:30:00Z"
+    }
+  ],
+  "stockReservations": [
+    {
+      "id": 1,
+      "orderId": 1,
+      "variantId": 3,
+      "quantity": 1,
+      "status": "reserved",
+      "reservedBy": 2,
+      "reservedAt": "2026-03-10T09:20:00Z",
+      "releasedAt": null
+    },
+    {
+      "id": 2,
+      "orderId": 2,
+      "variantId": 7,
+      "quantity": 1,
+      "status": "reserved",
+      "reservedBy": 2,
+      "reservedAt": "2026-03-09T14:10:00Z",
+      "releasedAt": null
+    },
+    {
+      "id": 3,
+      "orderId": 3,
+      "variantId": 5,
+      "quantity": 1,
+      "status": "consumed",
+      "reservedBy": 2,
+      "reservedAt": "2026-03-08T11:10:00Z",
+      "releasedAt": "2026-03-09T08:30:00Z"
+    }
+  ],
+  "stockChecks": [
+    {
+      "id": 1,
+      "variantId": 1,
+      "expectedQuantity": 8,
+      "actualQuantity": 8,
+      "differenceQuantity": 0,
+      "status": "completed",
+      "checkedBy": 2,
+      "checkedAt": "2026-03-09T16:00:00Z",
+      "note": "Monthly stock check"
+    },
+    {
+      "id": 2,
+      "variantId": 7,
+      "expectedQuantity": 24,
+      "actualQuantity": 24,
+      "differenceQuantity": 0,
+      "status": "completed",
+      "checkedBy": 2,
+      "checkedAt": "2026-03-09T16:30:00Z",
+      "note": "Daily count"
+    }
+  ],
+  "damagedReports": [
+    {
+      "id": 1,
+      "variantId": 1,
+      "quantity": 1,
+      "reason": "Scratch on body",
+      "status": "reported",
+      "reportedBy": 2,
+      "reportedAt": "2026-03-08T15:00:00Z"
+    },
+    {
+      "id": 2,
+      "variantId": 4,
+      "quantity": 1,
+      "reason": "Box damaged during inbound",
+      "status": "confirmed",
+      "reportedBy": 2,
+      "reportedAt": "2026-03-07T15:30:00Z"
+    }
+  ],
+  "restockRequests": [
+    {
+      "id": 1,
+      "variantId": 1,
+      "requestedQuantity": 10,
+      "reason": "Low stock threshold reached",
+      "status": "pending",
+      "requestedBy": 2,
+      "requestedAt": "2026-03-10T10:00:00Z"
+    },
+    {
+      "id": 2,
+      "variantId": 6,
+      "requestedQuantity": 8,
+      "reason": "Sales campaign preparation",
+      "status": "approved",
+      "requestedBy": 2,
+      "requestedAt": "2026-03-09T11:00:00Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": 1,
+      "productId": 1,
+      "userId": 3,
+      "orderId": 3,
+      "rating": 5,
+      "title": "Excellent laptop",
+      "comment": "Powerful performance and beautiful display.",
+      "status": "visible",
+      "isVerifiedPurchase": true,
+      "createdAt": "2026-03-10T12:00:00Z",
+      "updatedAt": "2026-03-10T12:00:00Z"
+    },
+    {
+      "id": 2,
+      "productId": 6,
+      "userId": 4,
+      "orderId": 2,
+      "rating": 4,
+      "title": "Very good for office work",
+      "comment": "Battery is great and the machine is light.",
+      "status": "visible",
+      "isVerifiedPurchase": true,
+      "createdAt": "2026-03-10T12:15:00Z",
+      "updatedAt": "2026-03-10T12:15:00Z"
+    },
+    {
+      "id": 3,
+      "productId": 3,
+      "userId": 3,
+      "orderId": null,
+      "rating": 3,
+      "title": "Need more details",
+      "comment": "I want more information about thermal performance.",
+      "status": "hidden",
+      "isVerifiedPurchase": false,
+      "createdAt": "2026-03-09T12:00:00Z",
+      "updatedAt": "2026-03-09T12:10:00Z"
+    }
+  ],
+  "reviewReplies": [
+    {
+      "id": 1,
+      "reviewId": 1,
+      "staffId": 2,
+      "message": "Thank you for your feedback.",
+      "createdAt": "2026-03-10T13:00:00Z"
+    },
+    {
+      "id": 2,
+      "reviewId": 2,
+      "staffId": 2,
+      "message": "Thank you. We are glad you like it.",
+      "createdAt": "2026-03-10T13:10:00Z"
+    }
+  ],
+  "productQuestions": [
+    {
+      "id": 1,
+      "productId": 2,
+      "userId": 3,
+      "question": "Does this laptop support RAM upgrade?",
+      "answer": "Yes, depending on the configuration.",
+      "answeredBy": 2,
+      "status": "answered",
+      "createdAt": "2026-03-10T11:00:00Z",
+      "answeredAt": "2026-03-10T11:30:00Z"
+    },
+    {
+      "id": 2,
+      "productId": 3,
+      "userId": 4,
+      "question": "How loud is the cooling fan when gaming?",
+      "answer": null,
+      "answeredBy": null,
+      "status": "pending",
+      "createdAt": "2026-03-10T11:20:00Z",
+      "answeredAt": null
+    }
+  ],
+  "consultationRequests": [
+    {
+      "id": 1,
+      "guestName": "Tran Van B",
+      "guestEmail": "guest@example.com",
+      "guestPhone": "0988888888",
+      "userId": null,
+      "preferredCategoryId": 2,
+      "budgetMin": 30000000,
+      "budgetMax": 50000000,
+      "message": "Need a laptop for coding and design.",
+      "status": "pending",
+      "assignedStaffId": 2,
+      "responseMessage": null,
+      "createdAt": "2026-03-10T08:20:00Z",
+      "updatedAt": "2026-03-10T08:20:00Z"
+    },
+    {
+      "id": 2,
+      "guestName": null,
+      "guestEmail": null,
+      "guestPhone": null,
+      "userId": 3,
+      "preferredCategoryId": 3,
+      "budgetMin": 40000000,
+      "budgetMax": 55000000,
+      "message": "Need a business laptop with good battery.",
+      "status": "responded",
+      "assignedStaffId": 2,
+      "responseMessage": "We recommend ThinkPad X1 Carbon and Dell XPS 15.",
+      "createdAt": "2026-03-09T10:00:00Z",
+      "updatedAt": "2026-03-09T11:00:00Z"
+    }
+  ],
+  "quotations": [
+    {
+      "id": 1,
+      "quotationCode": "QT-20260310-0001",
+      "customerId": 3,
+      "staffId": 2,
+      "status": "sent",
+      "items": [
+        {
+          "productId": 2,
+          "variantId": 3,
+          "quantity": 1,
+          "unitPrice": 54990000,
+          "discount": 1000000
+        }
+      ],
+      "total": 53990000,
+      "note": "Special discount for returning customer",
+      "createdAt": "2026-03-10T10:30:00Z",
+      "updatedAt": "2026-03-10T10:45:00Z"
+    },
+    {
+      "id": 2,
+      "quotationCode": "QT-20260309-0002",
+      "customerId": 4,
+      "staffId": 2,
+      "status": "accepted",
+      "items": [
+        {
+          "productId": 6,
+          "variantId": 7,
+          "quantity": 1,
+          "unitPrice": 35990000,
+          "discount": 0
+        }
+      ],
+      "total": 35990000,
+      "note": "Standard quotation",
+      "createdAt": "2026-03-09T09:30:00Z",
+      "updatedAt": "2026-03-09T10:00:00Z"
+    }
+  ],
+  "supportTickets": [
+    {
+      "id": 1,
+      "ticketCode": "SUP-20260310-0001",
+      "userId": 3,
+      "orderId": 1,
+      "category": "order_issue",
+      "subject": "Need invoice copy",
+      "description": "Please resend my invoice.",
+      "priority": "medium",
+      "status": "open",
+      "assignedStaffId": 2,
+      "createdAt": "2026-03-10T11:00:00Z",
+      "updatedAt": "2026-03-10T11:00:00Z"
+    },
+    {
+      "id": 2,
+      "ticketCode": "SUP-20260309-0002",
+      "userId": 4,
+      "orderId": 2,
+      "category": "shipping_question",
+      "subject": "When will my order arrive?",
+      "description": "Please update shipping ETA.",
+      "priority": "low",
+      "status": "in_progress",
+      "assignedStaffId": 2,
+      "createdAt": "2026-03-09T16:00:00Z",
+      "updatedAt": "2026-03-10T07:00:00Z"
+    }
+  ],
+  "supportMessages": [
+    {
+      "id": 1,
+      "ticketId": 1,
+      "senderId": 3,
+      "senderRole": "customer",
+      "message": "Please resend my invoice.",
+      "createdAt": "2026-03-10T11:00:00Z"
+    },
+    {
+      "id": 2,
+      "ticketId": 1,
+      "senderId": 2,
+      "senderRole": "staff",
+      "message": "We will send it to your email shortly.",
+      "createdAt": "2026-03-10T11:10:00Z"
+    },
+    {
+      "id": 3,
+      "ticketId": 2,
+      "senderId": 4,
+      "senderRole": "customer",
+      "message": "Please update shipping ETA.",
+      "createdAt": "2026-03-09T16:00:00Z"
+    },
+    {
+      "id": 4,
+      "ticketId": 2,
+      "senderId": 2,
+      "senderRole": "staff",
+      "message": "Your order is in transit and expected tomorrow.",
+      "createdAt": "2026-03-10T07:00:00Z"
+    }
+  ],
+  "warrantyRequests": [
+    {
+      "id": 1,
+      "requestCode": "WAR-20260310-0001",
+      "userId": 3,
+      "orderId": 1,
+      "productId": 2,
+      "variantId": 3,
+      "issueType": "hardware_issue",
+      "description": "The keyboard backlight is not working.",
+      "status": "pending_inspection",
+      "assignedStaffId": 2,
+      "createdAt": "2026-03-10T12:30:00Z",
+      "updatedAt": "2026-03-10T12:30:00Z"
+    },
+    {
+      "id": 2,
+      "requestCode": "WAR-20260309-0002",
+      "userId": 4,
+      "orderId": 2,
+      "productId": 6,
+      "variantId": 7,
+      "issueType": "battery_issue",
+      "description": "Battery drains too quickly.",
+      "status": "approved",
+      "assignedStaffId": 2,
+      "createdAt": "2026-03-09T13:00:00Z",
+      "updatedAt": "2026-03-10T08:00:00Z"
+    }
+  ],
+  "warrantyCases": [
+    {
+      "id": 1,
+      "warrantyRequestId": 1,
+      "caseCode": "WC-20260310-0001",
+      "inspectionDate": "2026-03-12T09:00:00Z",
+      "inspectionResult": null,
+      "resolution": null,
+      "status": "scheduled",
+      "handledBy": 2,
+      "updatedAt": "2026-03-10T13:00:00Z"
+    },
+    {
+      "id": 2,
+      "warrantyRequestId": 2,
+      "caseCode": "WC-20260309-0002",
+      "inspectionDate": "2026-03-11T10:00:00Z",
+      "inspectionResult": "Battery health issue confirmed",
+      "resolution": "Battery replacement approved",
+      "status": "repairing",
+      "handledBy": 2,
+      "updatedAt": "2026-03-10T09:00:00Z"
+    }
+  ],
+  "returnRequests": [
+    {
+      "id": 1,
+      "orderId": 1,
+      "userId": 3,
+      "reason": "Changed mind",
+      "description": "I want to return the product.",
+      "status": "pending_approval",
+      "requestedAt": "2026-03-10T14:00:00Z",
+      "reviewedBy": null,
+      "reviewedAt": null
+    }
+  ],
+  "refundRequests": [
+    {
+      "id": 1,
+      "orderId": 1,
+      "userId": 3,
+      "paymentId": 1,
+      "amount": 54540000,
+      "reason": "Order returned",
+      "status": "pending",
+      "requestedAt": "2026-03-10T14:10:00Z",
+      "approvedBy": null,
+      "approvedAt": null
+    }
+  ],
+  "coupons": [
+    {
+      "id": 1,
+      "code": "WELCOME500K",
+      "name": "Welcome Coupon",
+      "description": "Discount 500,000 VND for orders above 20,000,000 VND",
+      "discountType": "fixed",
+      "discountValue": 500000,
+      "minOrderValue": 20000000,
+      "maxDiscountValue": 500000,
+      "usageLimit": 100,
+      "usedCount": 10,
+      "startDate": "2026-03-01T00:00:00Z",
+      "endDate": "2026-03-31T23:59:59Z",
+      "status": "active",
+      "createdBy": 2,
+      "approvedBy": 1
+    },
+    {
+      "id": 2,
+      "code": "SALE10",
+      "name": "Sale 10 Percent",
+      "description": "10 percent discount, maximum 2,000,000 VND",
+      "discountType": "percent",
+      "discountValue": 10,
+      "minOrderValue": 30000000,
+      "maxDiscountValue": 2000000,
+      "usageLimit": 200,
+      "usedCount": 35,
+      "startDate": "2026-03-01T00:00:00Z",
+      "endDate": "2026-03-20T23:59:59Z",
+      "status": "active",
+      "createdBy": 2,
+      "approvedBy": 1
+    }
+  ],
+  "couponUsages": [
+    {
+      "id": 1,
+      "couponId": 1,
+      "userId": 3,
+      "orderId": 1,
+      "usedAt": "2026-03-10T09:00:00Z",
+      "discountAmount": 500000
+    }
+  ],
+  "banners": [
+    {
+      "id": 1,
+      "title": "MacBook Pro Sale",
+      "subtitle": "Premium performance for creators",
+      "imageUrl": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?w=1200&q=80",
+      "link": "/products/macbook-pro-16",
+      "position": "homepage_hero",
+      "sortOrder": 1,
+      "status": "active",
+      "createdBy": 2,
+      "updatedBy": 2,
+      "createdAt": "2026-03-01T10:00:00Z",
+      "updatedAt": "2026-03-10T08:00:00Z"
+    },
+    {
+      "id": 2,
+      "title": "Gaming Laptop Week",
+      "subtitle": "High FPS, high performance",
+      "imageUrl": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?w=1200&q=80",
+      "link": "/categories/gaming-laptop",
+      "position": "homepage_secondary",
+      "sortOrder": 2,
+      "status": "active",
+      "createdBy": 2,
+      "updatedBy": 2,
+      "createdAt": "2026-03-01T10:30:00Z",
+      "updatedAt": "2026-03-10T08:00:00Z"
+    }
+  ],
+  "homepageSections": [
+    {
+      "id": 1,
+      "sectionKey": "featured_products",
+      "sectionTitle": "Featured Products",
+      "status": "active",
+      "sortOrder": 1,
+      "config": {
+        "productIds": [
+          1,
+          2,
+          6
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "sectionKey": "top_gaming",
+      "sectionTitle": "Top Gaming Laptops",
+      "status": "active",
+      "sortOrder": 2,
+      "config": {
+        "productIds": [
+          3
+        ]
+      }
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "userId": 3,
+      "type": "order_status",
+      "title": "Order Confirmed",
+      "message": "Your order ORD-20260310-0001 has been confirmed.",
+      "status": "unread",
+      "createdAt": "2026-03-10T09:35:00Z"
+    },
+    {
+      "id": 2,
+      "userId": 4,
+      "type": "shipping_status",
+      "title": "Order in transit",
+      "message": "Your order ORD-20260309-0002 is on the way.",
+      "status": "read",
+      "createdAt": "2026-03-10T06:35:00Z"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": 1,
+      "userId": 1,
+      "action": "CREATE_STAFF_ACCOUNT",
+      "entityType": "users",
+      "entityId": 2,
+      "description": "Admin created staff account",
+      "ipAddress": "127.0.0.1",
+      "createdAt": "2026-03-01T08:30:00Z"
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "action": "CONFIRM_ORDER",
+      "entityType": "orders",
+      "entityId": 1,
+      "description": "Staff confirmed order ORD-20260310-0001",
+      "ipAddress": "127.0.0.1",
+      "createdAt": "2026-03-10T09:30:00Z"
+    },
+    {
+      "id": 3,
+      "userId": 1,
+      "action": "APPROVE_COUPON",
+      "entityType": "coupons",
+      "entityId": 2,
+      "description": "Admin approved coupon SALE10",
+      "ipAddress": "127.0.0.1",
+      "createdAt": "2026-03-01T11:00:00Z"
+    }
+  ],
+  "systemSettings": [
+    {
+      "id": 1,
+      "key": "store_name",
+      "value": "Laptop Shop Pro",
+      "updatedBy": 1,
+      "updatedAt": "2026-03-10T08:00:00Z"
+    },
+    {
+      "id": 2,
+      "key": "support_email",
+      "value": "support@laptopshop.com",
+      "updatedBy": 1,
+      "updatedAt": "2026-03-10T08:00:00Z"
+    },
+    {
+      "id": 3,
+      "key": "support_hotline",
+      "value": "1900 1234",
+      "updatedBy": 1,
+      "updatedAt": "2026-03-10T08:00:00Z"
+    },
+    {
+      "id": 4,
+      "key": "allow_guest_consultation",
+      "value": "true",
+      "updatedBy": 1,
+      "updatedAt": "2026-03-10T08:00:00Z"
+    }
+  ],
+  "paymentSettings": [
+    {
+      "id": 1,
+      "provider": "VNPAY",
+      "isEnabled": true,
+      "config": {
+        "sandbox": true,
+        "merchantCode": "TEST123"
+      },
+      "updatedBy": 1,
+      "updatedAt": "2026-03-10T08:00:00Z"
+    },
+    {
+      "id": 2,
+      "provider": "MOMO",
+      "isEnabled": true,
+      "config": {
+        "sandbox": true,
+        "partnerCode": "MOMO123"
+      },
+      "updatedBy": 1,
+      "updatedAt": "2026-03-10T08:00:00Z"
+    },
+    {
+      "id": 3,
+      "provider": "COD",
+      "isEnabled": true,
+      "config": {},
+      "updatedBy": 1,
+      "updatedAt": "2026-03-10T08:00:00Z"
+    }
+  ],
+  "shippingSettings": [
+    {
+      "id": 1,
+      "provider": "GHN",
+      "isEnabled": true,
+      "defaultShippingFee": 50000,
+      "freeShippingThreshold": 30000000,
+      "updatedBy": 1,
+      "updatedAt": "2026-03-10T08:00:00Z"
+    },
+    {
+      "id": 2,
+      "provider": "GHTK",
+      "isEnabled": true,
+      "defaultShippingFee": 45000,
+      "freeShippingThreshold": 30000000,
+      "updatedBy": 1,
+      "updatedAt": "2026-03-10T08:00:00Z"
+    }
+  ]
+}
+
+
+
+

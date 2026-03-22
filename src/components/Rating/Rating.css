@@ -1,0 +1,109 @@
+/* Rating container */
+.rating-container {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.rating-stars {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+/* Individual star */
+.rating-star {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.15s ease;
+  flex-shrink: 0;
+  color: #f59e0b;
+}
+
+.rating-star svg {
+  display: block;
+}
+
+/* Empty star */
+.rating-star.empty svg {
+  color: #e2e8f0;
+}
+
+/* Full star */
+.rating-star.full svg {
+  color: #f59e0b;
+}
+
+/* Half star */
+.rating-star.half svg {
+  color: #f59e0b;
+}
+
+/* Interactive mode */
+.rating-interactive .rating-star {
+  cursor: pointer;
+}
+
+.rating-interactive .rating-star:hover {
+  transform: scale(1.15);
+}
+
+.rating-interactive .rating-star:active {
+  transform: scale(0.95);
+}
+
+/* Size variants */
+.rating-sm {
+  gap: 4px;
+}
+
+.rating-sm .rating-star {
+  gap: 1px;
+}
+
+.rating-lg {
+  gap: 8px;
+}
+
+.rating-lg .rating-star {
+  gap: 3px;
+}
+
+/* Count text */
+.rating-count {
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 500;
+  margin-left: 2px;
+}
+
+.rating-sm .rating-count {
+  font-size: 12px;
+}
+
+.rating-lg .rating-count {
+  font-size: 15px;
+}
+
+/* Numeric score */
+.rating-score {
+  color: #f59e0b;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.rating-sm .rating-score {
+  font-size: 12px;
+}
+
+.rating-lg .rating-score {
+  font-size: 16px;
+}
+
+/* Hover highlight in interactive mode */
+.rating-interactive .rating-star:hover svg,
+.rating-interactive .rating-star:hover ~ .rating-star svg {
+  fill: #fcd34d;
+  stroke: #f59e0b;
+}
